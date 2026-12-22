@@ -178,4 +178,5 @@ int main(void) {
  [Constants](Documentation/Variables/constants.md)
     </details>
 
-## Now that you have learn about variables, check out [Functions](Documentation/Functions/functions.md)
+## Now that you have learn about variables, check out [Functions in C](/c/Documentation/Functions/functions.md)
+ 
