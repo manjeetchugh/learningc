@@ -190,5 +190,5 @@ char character = 'a';
 </details>
 
 ## Now that you have learnt syntax of C,Check out
- -  ### [variables](c/Documentation/Variables/variables.md)
+ -  ### [variables]([Variables in C](../Variables/variables.md)
  - [a juicy cheatsheet](cheatsheet.md)
