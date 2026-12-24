@@ -71,7 +71,7 @@ Message: Hello BSS
 
 ## 3. Heap Segment
 
-The heap is used for dynamic memory allocation. Functions such as `malloc()`, `realloc()`, and `free()` manage allocated storage. Allocations may come from multiple regions, depending on the implementation.
+The heap handles dynamic memory allocation. Functions such as `malloc()`, `realloc()`, and `free()` manage allocated storage. Allocations may come from multiple regions, depending on the implementation.
 
 ```c
 #include <stdlib.h>
