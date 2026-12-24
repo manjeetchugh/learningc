@@ -20,11 +20,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-The string is: Geeks
-```
+Output: `The string is: Geeks`
 
 ### Explanation
 
@@ -62,11 +58,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-G
-```
+Output: `G`
 
 ## Update
 
@@ -85,11 +77,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-R
-```
+Output: `R`
 
 ## String Length
 
@@ -107,11 +95,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-5
-```
+Output: `5`
 
 `strlen()` returns the length of "Geeks", which is 5, excluding the null character.
 
@@ -155,11 +139,7 @@ int main(void) {
 Geeks
 ```
 
-**Output**
-
-```text
-Geeks
-```
+Output: `Geeks`
 
 In the above program, the string is taken as input using `scanf()` and is also printed. `scanf()` with `%s` stops reading input when it encounters whitespace (space, tab, or newline).
 
@@ -193,11 +173,7 @@ int main(void) {
 Geeks For Geeks
 ```
 
-**Output**
-
-```text
-Geeks For Geeks
-```
+Output: `Geeks For Geeks`
 
 ### Using fgets()
 
@@ -226,11 +202,7 @@ int main(void) {
 Geeks For Geeks
 ```
 
-**Output**
-
-```text
-Geeks For Geeks
-```
+Output: `Geeks For Geeks`
 
 > [!NOTE]
 > `fgets()` retains the newline if it fits in the buffer.
@@ -255,11 +227,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-GeeksforGeeks
-```
+Output: `GeeksforGeeks`
 
 ## Strings and Pointers in C
 
@@ -285,11 +253,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-Geeks
-```
+Output: `Geeks`
 
 ## String Literals
 
@@ -312,11 +276,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-Hello World
-```
+Output: `Hello World`
 
 ### Explanation
 
@@ -339,3 +299,4 @@ This prints the string starting from the address stored in `str`.
 
 > [!TIP]
 > Use `const char *` for pointers to string literals and a character array for writable string storage.
+
