@@ -7,8 +7,8 @@
 
 ## const
 
-```text
-10
+```c
+const data_type name = value;
 ```
 
 ```c
@@ -25,6 +25,10 @@ int main() {
 ## define
 
 ```c
+#define CONSTANT_NAME value
+```
+
+```c
 #include <stdio.h>
 #define PI 3.14
 
@@ -32,10 +36,6 @@ int main() {
     printf("%.2f", PI);
     return 0;
 }
-```
-
-```c
-const data_type name = value;
 ```
 
 A `const` object follows scope rules. A macro remains defined until `#undef` or the end of the preprocessing unit. A C `const` object is not generally an integer constant expression.
