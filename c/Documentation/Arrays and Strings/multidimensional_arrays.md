@@ -5,28 +5,20 @@ Elements are contiguous in row-major order. Total storage is the product of dime
 ## 2D arrays
 
 ```c
-type arrName[size1][size2] /* ... */ [sizeN];
+type arr_name[m][n];
 ```
 
 ```c
-int arr[10][20];
+int arr[3][4] = {
+    {0, 1, 2, 3},
+    {4, 5, 6, 7},
+    {8, 9, 10, 11}
+};
 ```
 
 ```c
-type arr_name[][n] = { /* values */ };
+arr_name[i][j]
 ```
-
-```c
-for (int i = 0; i < row; i++) {
-    for (int j = 0; j < col; j++) {
-        arr[i][j];
-    }
-}
-```
-
-Indices start at zero. The first dimension may be omitted in an initializer; later dimensions must be known.
-
-## Pass to a function
 
 ```c
 #include <stdio.h>
@@ -46,27 +38,32 @@ int main(void) {
 }
 ```
 
+Indices start at zero. The first dimension may be omitted in an initializer; later dimensions must be known.
+
+## Pass to a function
+
+```c
+void printArray(int arr[][3], int rows) {
+    for (int i = 0; i < rows; i++) {
+        for (int j = 0; j < 3; j++) {
+            printf("%d ", arr[i][j]);
+        }
+    }
+}
+```
+
 The column count determines the row stride.
 
 ## 3D arrays
 
-```text
-arr[0][0]: 0    arr[0][1]: 1
-arr[1][0]: 2    arr[1][1]: 3
-arr[2][0]: 4    arr[2][1]: 5
+```c
+type arr_name[x][m][n];
 ```
 
 ```c
-int arr[2][2][2];
-```
-
-```c
-int arr[][3][2] = {
-    {
-        {1, 2},
-        {3, 4},
-        {5, 6}
-    }
+int arr[2][3][2] = {
+    {{1, 1}, {2, 3}, {4, 5}},
+    {{6, 7}, {8, 9}, {10, 11}}
 };
 ```
 
@@ -75,10 +72,38 @@ arr[1][2][0];
 ```
 
 ```c
-for (int d = 0; d < depth; d++) {
-    for (int i = 0; i < row; i++) {
-        for (int j = 0; j < col; j++) {
-            arr[d][i][j];
+#include <stdio.h>
+
+int main(void) {
+    // Create and initialize the 3-dimensional array
+    int arr[2][3][2] = {
+        {{1, 1}, {2, 3}, {4, 5}},
+        {{6, 7}, {8, 9}, {10, 11}}
+    };
+
+    // Loop through the depth
+    for (int i = 0; i < 2; ++i) {
+        // Loop through the rows of each depth
+        for (int j = 0; j < 3; ++j) {
+            // Loop through the columns of each row
+            for (int k = 0; k < 2; ++k) {
+                printf("arr[%i][%i][%i] = %d   ", i, j, k, arr[i][j][k]);
+            }
+            printf("\n");
+        }
+        printf("\n\n");
+    }
+    return 0;
+}
+```
+
+```c
+void printArray(int arr[][3][2], int depth) {
+    for (int d = 0; d < depth; d++) {
+        for (int i = 0; i < 3; i++) {
+            for (int j = 0; j < 2; j++) {
+                printf("%d ", arr[d][i][j]);
+            }
         }
     }
 }
