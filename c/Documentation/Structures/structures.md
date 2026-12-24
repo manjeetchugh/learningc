@@ -2,7 +2,7 @@
 
 A structure in C is a user-defined data type that groups related variables of different data types under a single name. It is useful for representing real-world entities and organizing related data into a single unit.
 
-The `struct` keyword is used to define a structure, and its variables are called members. Structure members can have different valid data types, including arrays, pointers, and other structures.
+The `struct` keyword can define a structure, and its variables are called members. Structure members can have different valid data types, including arrays, pointers, and other structures.
 
 Structures are widely used to represent students, employees, and products, and to build data structures such as linked lists and trees.
 
