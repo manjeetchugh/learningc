@@ -150,7 +150,7 @@ Increment (`++`) increases a variable's value by one, while decrement (`--`) dec
     printf("After ++a: %d\n", a);         // Prints 7
 
 > [!IMPORTANT]
-> In `printf("Value: %d", a++)`, the original value of `a` is used for the output before the increment takes effect. With `++a`, the increment happens before the new value is produced.
+> In `printf("Value: %d", a++)`, the original value of `a` handles the output before the increment takes effect. With `++a`, the increment happens before the new value is produced.
 >
 > Avoid modifying the same variable multiple times in a single expression when the order of evaluation is not guaranteed.
 
