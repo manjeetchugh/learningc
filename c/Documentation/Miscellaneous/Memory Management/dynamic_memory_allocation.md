@@ -52,11 +52,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-1 2 3 4 5
-```
+Output: `1 2 3 4 5`
 
 The call to `malloc(5 * sizeof(int))` allocates enough memory for five integers. The pointer can be used like an array, and `free(ptr)` releases the memory after use.
 
@@ -84,11 +80,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-Memory allocated successfully
-```
+Output: `Memory allocated successfully`
 
 > [!NOTE]
 > In C, an explicit cast such as `(int *)malloc(...)` is unnecessary. `malloc()` returns a `void *`, which can be implicitly converted to an object pointer type.
@@ -127,11 +119,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-0 0 0 0 0
-```
+Output: `0 0 0 0 0`
 
 The call to `calloc(5, sizeof(int))` allocates memory for five integers, initialized to zero. The pointer can access the allocated memory like an array.
 
@@ -162,11 +150,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-0 0 0 0 0
-```
+Output: `0 0 0 0 0`
 
 After `free(ptr)`, the pointer no longer refers to a live allocation. Setting `ptr` to `NULL` helps prevent accidental use through that variable.
 
@@ -229,11 +213,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-1 2 3 4 5 6 7 8 9 10
-```
+Output: `1 2 3 4 5 6 7 8 9 10`
 
 A temporary pointer safely handles reallocation failure without losing the original memory block.
 
@@ -306,11 +286,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-10 20 30 40 50
-```
+Output: `10 20 30 40 50`
 
 ## Common Issues in Dynamic Memory Allocation
 
@@ -318,3 +294,4 @@ int main(void) {
 - **Dangling pointers** — Using a pointer after its allocation has been freed can cause undefined behavior.
 - **Fragmentation** — Repeated allocations and deallocations can leave memory divided into less useful blocks.
 - **Allocation failures** — Check allocation results and handle failures before accessing memory.
+
