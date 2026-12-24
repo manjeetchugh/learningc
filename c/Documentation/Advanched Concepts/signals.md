@@ -1,31 +1,14 @@
 # Signals in C
 
-A signal is a notification delivered to a process or thread about an event. Signals can arise from user actions such as Ctrl+C, program faults, or another process.
+A signal notifies a process or thread of an event. Ctrl+C typically sends `SIGINT`.
 
-## Signal Handling
+## Handle a signal
 
-A program can choose how to respond to many signals by installing a handler using `signal()` from `<signal.h>`. Some signals cannot be caught or ignored on POSIX systems.
-
-## Default Signal Actions
-
-Depending on the signal and operating system, the default action may be to
-
-- Ignore the signal.
-- Terminate the process, possibly producing a core dump.
-- Stop the process.
-- Continue a stopped process.
-
-For example, Ctrl+C in a terminal typically sends `SIGINT`, whose default action is to terminate the process.
-
-## User-Defined Signal Handlers
-
-A handler returns `void` and accepts an `int` identifying the signal.
+`signal(type, handler)` installs a handler returning `void` and taking an `int`. Check for `SIG_ERR`. Some POSIX signals cannot be caught or ignored.
 
 ```c
 signal(type, handler);
 ```
-
-The following POSIX example records an interrupt and exits the loop after Ctrl+C.
 
 ```c
 #include <signal.h>
@@ -55,20 +38,13 @@ int main(void) {
 }
 ```
 
-**Example output**
-
-```text
-Hello World!
-Hello World!
-Caught SIGINT
-```
-
 > [!CAUTION]
-> Signal handlers may run asynchronously. Keep them within the operations permitted by the applicable C or POSIX rules. A `volatile sig_atomic_t` flag lets the main program perform ordinary I/O after the handler returns.
+> Handlers may run asynchronously. Use only permitted operations. The example sets a `volatile sig_atomic_t` flag and performs I/O in `main`.
 
-## Generate Signals with raise()
+## Send a signal
 
-`raise()` sends a signal to the calling process or thread. It is declared in `<signal.h>` and returns zero on success or nonzero on failure.
+- `raise(sig)` signals the calling process or thread. Zero indicates success.
+- POSIX `kill(pid, sig)` signals a process or process group.
 
 ```c
 #include <signal.h>
@@ -94,16 +70,6 @@ int main(void) {
     return 0;
 }
 ```
-
-**Output**
-
-```text
-Interrupt handled
-```
-
-## The kill() Function
-
-POSIX provides `kill()` to send a signal to a process or process group. Its declaration is in `<signal.h>`. The example sends a signal to its own process ID.
 
 ```c
 int kill(pid_t pid, int sig);
@@ -138,9 +104,7 @@ int main(void) {
 }
 ```
 
-## Signal Types
-
-The standard C signals and additional POSIX signals are listed below. Default actions can depend on the system.
+## Signal reference
 
 | Signal | Description | Typical default action |
 | --- | --- | --- |
@@ -158,4 +122,4 @@ The standard C signals and additional POSIX signals are listed below. Default ac
 | `SIGTSTP` | Terminal stop, POSIX | Stop |
 
 > [!NOTE]
-> Signal numbers are implementation-defined. Use the symbolic names. `SIGKILL` and `SIGSTOP` cannot be caught, blocked, or ignored on POSIX systems.
+> Signal numbers vary. Use symbolic names. POSIX prohibits catching, blocking or ignoring `SIGKILL` and `SIGSTOP`.
