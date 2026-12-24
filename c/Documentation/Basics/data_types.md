@@ -5,8 +5,6 @@ A **data type** in C specifies the kind of value a variable can store, its range
 Data types help the compiler determine how to represent and interpret data in memory.
 <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/a0efd1b0-18fc-4d8e-879f-6eb7a975d82a" />
 
----
-
 ## Classification of Data Types
 
 C data types are commonly organized into three categories:
@@ -18,8 +16,6 @@ C data types are commonly organized into three categories:
 | User-defined | Types and aliases declared by programmers | `struct`, `union`, `enum`, `typedef` |
 
 > **Note:** `typedef` creates an alias for an existing type; it does not create an entirely new distinct type. C also has other types, including `_Bool` and, in modern C, `_Complex`.
-
----
 
 ## 1. Primitive Data Types
 
@@ -173,11 +169,7 @@ int main(void)
 }
 ```
 
-**Output**
-
-```text
-Sum: 30
-```
+Output: `Sum: 30`
 
 **Explanation**
 
@@ -188,8 +180,6 @@ Sum: 30
 > **Note:** Functions are not objects, and C does not allow arrays of functions. However, pointers to functions can be declared and used.
 
 </details>
-
----
 
 # 3. User-Defined Data Types
 
@@ -301,11 +291,7 @@ int main(void)
 }
 ```
 
-**Output**
-
-```text
-Day value: 2
-```
+Output: `Day value: 2`
 
 **Explanation**
 
@@ -344,19 +330,13 @@ int main(void)
 }
 ```
 
-**Output**
-
-```text
-Count: 100
-```
+Output: `Count: 100`
 
 **Explanation**
 
 - `typedef unsigned int uint;` defines `uint` as an alias for `unsigned int`.
 - `uint count = 100;` declares a variable using that alias.
 - `typedef` improves readability but does not create a distinct type.
-
----
 
 </details>
 
@@ -403,8 +383,6 @@ printf("Size of long long int: %zu\n", sizeof(long long int));
 printf("Size of long double: %zu\n", sizeof(long double));
 ```
 
----
-
 # Type Modifiers
 
 Type modifiers change the range or representation of certain integer and floating-point types.
@@ -424,8 +402,6 @@ The main modifiers are:
 | `signed int` | Integer type that can represent negative and positive values | `signed int temperature = -10;` |
 | `unsigned int` | Integer type that cannot represent negative values | `unsigned int count = 100U;` |
 | `long double` | Floating-point type with at least as much precision as `double` | `long double value = 3.14159L;` |
-
-**Example**
 
 ```c
 #include <stdio.h>
@@ -508,8 +484,6 @@ Here, `(int)a` converts the `float` value to an integer, truncating the decimal 
 
 **Note:** Type conversion can cause data loss, precision loss, or overflow, depending on the types involved.
 
----
-
 # Quick Reference Table
 
 | Data type | Purpose | Common size | `printf()` specifier |
@@ -526,8 +500,6 @@ Here, `(int)a` converts the `float` value to an integer, truncating the decimal 
 | `void` | No value | No object size | Not applicable |
 
 *The sizes shown are common examples, not universal guarantees.*
-
----
 
 ## Additional Notes
 <details>
@@ -605,8 +577,6 @@ int main(void)
 </details>
     
 </details>
-
----
 
 ## Key Takeaways
 
