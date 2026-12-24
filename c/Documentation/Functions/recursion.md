@@ -1,7 +1,5 @@
 # C Recursion
 
-
-
 Recursion is a programming technique where a function calls itself repeatedly until a specific base condition is met. A recursive function is one that performs self-calling behavior.
 
 ---
