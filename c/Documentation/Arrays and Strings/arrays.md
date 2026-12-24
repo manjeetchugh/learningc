@@ -4,16 +4,16 @@ An array stores a fixed number of same-type elements contiguously. Indices range
 
 ## Declare and initialize
 
-```text
-2 4 8 12 16 18
-```
-
 ```c
-int arr[5];
+data_type array_name[size];
 ```
 
 ```c
 int arr[5] = {2, 4, 8, 12, 16};
+```
+
+```c
+int arr[5] = {1, 2, 3};
 ```
 
 Missing initializer elements become zero. Uninitialized automatic arrays have indeterminate elements; static-storage arrays default to zero. Excess initializers require a diagnostic.
@@ -21,20 +21,18 @@ Missing initializer elements become zero. Uninitialized automatic arrays have in
 ## Access and update
 
 ```c
-array_name[index];
+#include <stdio.h>
+
+int main(void) {
+    int arr[5] = {2, 4, 8, 12, 16};
+
+    printf("%d ", arr[2]); // Third element
+    printf("%d ", arr[4]); // Last element
+    printf("%d ", arr[0]); // First element
+
+    return 0;
+}
 ```
-
-```text
-8 16 2
-```
-
-## Traverse
-
-```c
-array_name[index] = value;
-```
-
-## Element count
 
 ```c
 #include <stdio.h>
@@ -50,8 +48,48 @@ int main(void) {
 }
 ```
 
-```text
-1
+## Traverse
+
+```c
+#include <stdio.h>
+
+int main(void) {
+    int arr[5] = {2, 4, 8, 12, 16};
+
+    // Print each element using a loop
+    printf("Printing Array Elements\n");
+    for (int i = 0; i < 5; i++) {
+        printf("%d ", arr[i]);
+    }
+    printf("\n");
+
+    // Print array elements in reverse
+    printf("Printing Array Elements in Reverse\n");
+    for (int i = 4; i >= 0; i--) {
+        printf("%d ", arr[i]);
+    }
+
+    return 0;
+}
+```
+
+## Element count
+
+```c
+sizeof(array) / sizeof(array[0])
+```
+
+```c
+#include <stdio.h>
+
+int main(void) {
+    int arr[5] = {2, 4, 8, 12, 16};
+
+    size_t size = sizeof(arr) / sizeof(arr[0]);
+    printf("%zu", size);
+
+    return 0;
+}
 ```
 
 This formula requires an array in scope. It does not work on a pointer parameter.
