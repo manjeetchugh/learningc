@@ -8,7 +8,7 @@ Example: Copying one string to another using `strcpy()`, comparing two strings u
 
 ## `strlen()`
 
-The `strlen()` function is used to determine the length of a string. It returns the number of characters in the string, excluding the null terminator `'\0'`.
+The `strlen()` function can determine the length of a string. It returns the number of characters in the string, excluding the null terminator `'\0'`.
 
 It counts characters until it encounters the null character `'\0'`.
 It is declared in the `<string.h>` header file.
