@@ -113,7 +113,7 @@ int main(void) {
 5
 ```
 
-In this example, `strlen()` returns the length of "Geeks", which is 5, excluding the null character.
+`strlen()` returns the length of "Geeks", which is 5, excluding the null character.
 
 > [!NOTE]
 > `strlen()` returns a `size_t` value, which can be printed using `%zu`.
@@ -265,7 +265,7 @@ GeeksforGeeks
 
 A character pointer in C can store the address of the first character of a string. The string can then be accessed or traversed using pointer operations.
 
-A pointer to the beginning of the string allows characters to be accessed one by one. Pointer arithmetic can be used to move through the string without using array indexing.
+A pointer to the beginning of the string allows characters to be accessed one by one. Pointer arithmetic can move through the string without using array indexing.
 
 ```c
 #include <stdio.h>
