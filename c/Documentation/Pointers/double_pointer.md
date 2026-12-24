@@ -134,7 +134,7 @@ int main(void) {
 
 ### Explanation
 
-A 2D array can be visualized as rows and columns. In this example, the double pointer points to an array of row pointers, and each row is allocated separately using `malloc()`.
+A 2D array can be visualized as rows and columns. the double pointer points to an array of row pointers, and each row is allocated separately using `malloc()`.
 
 > [!IMPORTANT]
 > Separately allocated rows need not be contiguous in memory. Free each row before freeing the array of row pointers.
