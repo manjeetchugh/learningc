@@ -1,7 +1,5 @@
 # Arrays in C
 
-
-
 An array is a fixed-size collection of elements of the same data type stored in contiguous memory locations. Each element is accessed using an index, allowing efficient direct access.
 
 Array indexing starts from 0, so the first element is stored at index 0. Arrays can store multiple values of the same data type under a single variable name. C supports one-dimensional arrays as well as multidimensional arrays such as 2D and 3D arrays.
