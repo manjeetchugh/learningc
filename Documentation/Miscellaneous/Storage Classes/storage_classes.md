@@ -86,3 +86,11 @@ Compile both files together.
 ```sh
 gcc main.c printVar.c -o main
 ```
+
+<!-- nav:start -->
+
+---
+
+**Step 35 of 46** · ⬅️ [Macros](../Preprocessor/macros.md) · 🏠 [All topics](../../../README.md) · [Next: Linkage](../Linkage/internal_and_external_linkage.md) ➡️
+
+<!-- nav:end -->

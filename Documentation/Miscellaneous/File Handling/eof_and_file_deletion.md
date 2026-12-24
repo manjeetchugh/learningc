@@ -104,3 +104,11 @@ int main(void) {
     return 1;
 }
 ```
+
+<!-- nav:start -->
+
+---
+
+**Step 30 of 46** · ⬅️ [Binary records](read_write_structures_file.md) · 🏠 [All topics](../../../README.md) · [Next: Header files](../Header%20Files/header_files.md) ➡️
+
+<!-- nav:end -->

@@ -126,3 +126,10 @@ Happy Coding! 🍻
   alt="Footer"
   src="https://github.com/user-attachments/assets/00ef04cb-3e5c-4b6d-be10-ca6885d60f9c"/>
 
+<!-- nav:start -->
+
+---
+
+**Step 1 of 46** · 🏠 [All topics](../../README.md) · [Next: Basic rules and syntax](../Basics/syntax.md) ➡️
+
+<!-- nav:end -->

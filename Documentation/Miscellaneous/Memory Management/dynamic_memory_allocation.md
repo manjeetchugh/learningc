@@ -195,3 +195,11 @@ int main(void) {
 - **Dangling pointer:** a pointer refers to freed storage.
 - **Fragmentation:** free space becomes divided into less useful blocks.
 - **Allocation failure:** check the returned pointer.
+
+<!-- nav:start -->
+
+---
+
+**Step 26 of 46** · ⬅️ [Memory layout](memory_layout.md) · 🏠 [All topics](../../../README.md) · [Next: File handling](../File%20Handling/file_handling.md) ➡️
+
+<!-- nav:end -->

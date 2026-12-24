@@ -223,3 +223,11 @@ int main(void) {
     return n > 0 ? 0 : 1;
 }
 ```
+
+<!-- nav:start -->
+
+---
+
+**Step 44 of 46** · ⬅️ [Signals](signals.md) · 🏠 [All topics](../../README.md) · [Next: Socket programming](socket_programming.md) ➡️
+
+<!-- nav:end -->

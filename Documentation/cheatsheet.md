@@ -125,6 +125,6 @@ int main(void) {
 
 ---
 
-**Step 13 of 13** · ⬅️ [Nested Functions (GCC)](Functions/nested_functions.md) · 🏠 [All topics](../README.md)
+**Step 46 of 46** · ⬅️ [Socket programming](Advanched%20Concepts/socket_programming.md) · 🏠 [All topics](../README.md)
 
 <!-- nav:end -->

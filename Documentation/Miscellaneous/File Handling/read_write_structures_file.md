@@ -146,3 +146,11 @@ int main(void) {
     return 0;
 }
 ```
+
+<!-- nav:start -->
+
+---
+
+**Step 29 of 46** · ⬅️ [Reading files](reading_content_of_file.md) · 🏠 [All topics](../../../README.md) · [Next: EOF and file deletion](eof_and_file_deletion.md) ➡️
+
+<!-- nav:end -->

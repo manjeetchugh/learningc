@@ -75,3 +75,11 @@ int main(void) {
     return 0;
 }
 ```
+
+<!-- nav:start -->
+
+---
+
+**Step 40 of 46** · ⬅️ [Division by zero](../Miscellaneous/Error%20Handling/divide_by_zero.md) · 🏠 [All topics](../../README.md) · [Next: Generic selection](generic_keyword.md) ➡️
+
+<!-- nav:end -->

@@ -137,3 +137,11 @@ int main(void) {
 ```
 
 A pointer to a pointer lets a function update the caller's pointer. Check validity at each level before dereferencing.
+
+<!-- nav:start -->
+
+---
+
+**Step 20 of 46** · ⬅️ [Pointer arithmetic](pointer_arithmetic.md) · 🏠 [All topics](../../README.md) · [Next: Function pointers](function_pointer.md) ➡️
+
+<!-- nav:end -->

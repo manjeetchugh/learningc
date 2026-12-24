@@ -179,3 +179,11 @@ int main(void) {
 ```
 
 Both block functions return the number of complete elements. Raw structures may differ in padding, byte order and type sizes across systems.
+
+<!-- nav:start -->
+
+---
+
+**Step 27 of 46** · ⬅️ [Dynamic allocation](../Memory%20Management/dynamic_memory_allocation.md) · 🏠 [All topics](../../../README.md) · [Next: Reading files](reading_content_of_file.md) ➡️
+
+<!-- nav:end -->

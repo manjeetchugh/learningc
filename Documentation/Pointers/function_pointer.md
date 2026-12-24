@@ -153,3 +153,11 @@ int main(void) {
 ```
 
 Arrays of function pointers support indexed selection. Check division by zero; use a distinct error channel if every numeric result is valid.
+
+<!-- nav:start -->
+
+---
+
+**Step 21 of 46** · ⬅️ [Double pointers](double_pointer.md) · 🏠 [All topics](../../README.md) · [Next: Structures](../Structures/structures.md) ➡️
+
+<!-- nav:end -->

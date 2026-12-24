@@ -235,3 +235,11 @@ int main(void) {
     return 0;
 }
 ```
+
+<!-- nav:start -->
+
+---
+
+**Step 17 of 46** · ⬅️ [Strings](strings.md) · 🏠 [All topics](../../README.md) · [Next: Pointers](../Pointers/pointers.md) ➡️
+
+<!-- nav:end -->

@@ -150,3 +150,11 @@ int main(void) {
     return 0;
 }
 ```
+
+<!-- nav:start -->
+
+---
+
+**Step 18 of 46** · ⬅️ [String functions](../Arrays%20and%20Strings/string_functions.md) · 🏠 [All topics](../../README.md) · [Next: Pointer arithmetic](pointer_arithmetic.md) ➡️
+
+<!-- nav:end -->

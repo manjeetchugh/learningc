@@ -193,3 +193,11 @@ int main(void) {
     return 0;
 }
 ```
+
+<!-- nav:start -->
+
+---
+
+**Step 37 of 46** · ⬅️ [Linkage](../Linkage/internal_and_external_linkage.md) · 🏠 [All topics](../../../README.md) · [Next: Cleanup with goto](goto_exception_handling.md) ➡️
+
+<!-- nav:end -->

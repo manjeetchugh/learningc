@@ -106,3 +106,11 @@ Output depends on scheduling. Joining retrieves `PTHREAD_CANCELED` when cancella
 - **Race condition:** outcome depends on timing. Conflicting unsynchronized memory accesses can create a data race and undefined behavior.
 - **Deadlock:** threads wait indefinitely on one another.
 - **Starvation:** a thread repeatedly fails to obtain resources.
+
+<!-- nav:start -->
+
+---
+
+**Step 42 of 46** · ⬅️ [Generic selection](generic_keyword.md) · 🏠 [All topics](../../README.md) · [Next: Signals](signals.md) ➡️
+
+<!-- nav:end -->

@@ -61,3 +61,11 @@ int main(void) {
 ## Floating-point exceptions
 
 Where supported, `<fenv.h>` provides `feclearexcept()` and `fetestexcept()` for flags such as `FE_DIVBYZERO`. Behavior depends on the implementation and environment. Flags need not produce `SIGFPE`.
+
+<!-- nav:start -->
+
+---
+
+**Step 39 of 46** · ⬅️ [Cleanup with goto](goto_exception_handling.md) · 🏠 [All topics](../../../README.md) · [Next: Variadic functions](../../Advanched%20Concepts/variadic_functions.md) ➡️
+
+<!-- nav:end -->

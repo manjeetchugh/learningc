@@ -82,12 +82,10 @@ return 0;
 | No special characters | Cannot use `@`, `#`, `$`, `%`, etc. | `void myFunction();` | `void my$function();` `void my#func();` |
 | Lowercase for library functions | Standard C functions use lowercase | `printf();` `scanf();` `strlen();` | `Printf();` `SCANF();` |
 
-
-
 <!-- nav:start -->
 
 ---
 
-**Step 1 of 13** · 🏠 [All topics](../../README.md) · [Next: Data Types](data_types.md) ➡️
+**Step 2 of 46** · ⬅️ [Introduction to C](../Introduction/README.md) · 🏠 [All topics](../../README.md) · [Next: Data types](data_types.md) ➡️
 
 <!-- nav:end -->

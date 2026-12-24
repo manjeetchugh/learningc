@@ -170,3 +170,11 @@ int main(void) {
 ```
 
 `fread()` returns the number of complete elements read.
+
+<!-- nav:start -->
+
+---
+
+**Step 28 of 46** · ⬅️ [File handling](file_handling.md) · 🏠 [All topics](../../../README.md) · [Next: Binary records](read_write_structures_file.md) ➡️
+
+<!-- nav:end -->

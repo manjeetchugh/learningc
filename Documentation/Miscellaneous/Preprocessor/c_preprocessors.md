@@ -127,3 +127,11 @@ int main(void) {
 ```
 
 Predefined macros include `__FILE__`, `__LINE__`, `__DATE__` and `__TIME__`.
+
+<!-- nav:start -->
+
+---
+
+**Step 33 of 46** · ⬅️ [Time library](../Header%20Files/time_h.md) · 🏠 [All topics](../../../README.md) · [Next: Macros](macros.md) ➡️
+
+<!-- nav:end -->

@@ -125,3 +125,11 @@ int main(void) {
 | `mktime()` | Convert local components to calendar time |
 | `asctime()`, `ctime()` | Format as text |
 | `strftime()` | Format into a buffer |
+
+<!-- nav:start -->
+
+---
+
+**Step 32 of 46** · ⬅️ [Header files](header_files.md) · 🏠 [All topics](../../../README.md) · [Next: Preprocessor](../Preprocessor/c_preprocessors.md) ➡️
+
+<!-- nav:end -->

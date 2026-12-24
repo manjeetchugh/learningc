@@ -64,3 +64,11 @@ int main(void) {
     return 0;
 }
 ```
+
+<!-- nav:start -->
+
+---
+
+**Step 36 of 46** · ⬅️ [Storage classes](../Storage%20Classes/storage_classes.md) · 🏠 [All topics](../../../README.md) · [Next: Error handling](../Error%20Handling/error_handling.md) ➡️
+
+<!-- nav:end -->

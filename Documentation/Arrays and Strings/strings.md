@@ -154,3 +154,11 @@ Treat literals as read-only. Initialize a character array when you need a modifi
 ```c
 const char *str = "Hello World";
 ```
+
+<!-- nav:start -->
+
+---
+
+**Step 16 of 46** · ⬅️ [Multidimensional arrays](multidimensional_arrays.md) · 🏠 [All topics](../../README.md) · [Next: String functions](string_functions.md) ➡️
+
+<!-- nav:end -->

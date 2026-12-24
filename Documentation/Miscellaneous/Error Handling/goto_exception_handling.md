@@ -72,3 +72,11 @@ cleanup:
 > Labels belong to the same function. Initialize resources before jumps that may reach cleanup. Check `ferror()` after a failed read; an empty file also returns no data.
 
 Prefer direct returns for simple failures. `setjmp()` and `longjmp()` transfer control across functions and require care with cleanup and variable state.
+
+<!-- nav:start -->
+
+---
+
+**Step 38 of 46** · ⬅️ [Error handling](error_handling.md) · 🏠 [All topics](../../../README.md) · [Next: Division by zero](divide_by_zero.md) ➡️
+
+<!-- nav:end -->

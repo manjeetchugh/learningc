@@ -72,3 +72,11 @@ int main(void) {
 ```
 
 The enum's compatible integer type and size depend on the implementation.
+
+<!-- nav:start -->
+
+---
+
+**Step 24 of 46** · ⬅️ [Unions](unions.md) · 🏠 [All topics](../../README.md) · [Next: Memory layout](../Miscellaneous/Memory%20Management/memory_layout.md) ➡️
+
+<!-- nav:end -->

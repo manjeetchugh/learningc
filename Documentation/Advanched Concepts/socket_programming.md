@@ -180,3 +180,11 @@ Client: Hello from server
 - **Connection failures** — Check that the server is running and the address and port match.
 - **Binding errors** — The address or port may already be in use. Choose an available port or stop the other application.
 - **Blocking sockets** — Calls such as `accept()` and `recv()` may wait for a connection or data. Nonblocking operation is available when needed.
+
+<!-- nav:start -->
+
+---
+
+**Step 45 of 46** · ⬅️ [POSIX file I/O](input_output_system_calls.md) · 🏠 [All topics](../../README.md) · [Next: C cheatsheet](../cheatsheet.md) ➡️
+
+<!-- nav:end -->

@@ -93,3 +93,11 @@ int multiply(int a, int b);
 ```
 
 Include with `#include "math_utils.h"`.
+
+<!-- nav:start -->
+
+---
+
+**Step 31 of 46** · ⬅️ [EOF and file deletion](../File%20Handling/eof_and_file_deletion.md) · 🏠 [All topics](../../../README.md) · [Next: Time library](time_h.md) ➡️
+
+<!-- nav:end -->

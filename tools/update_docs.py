@@ -12,30 +12,62 @@ from urllib.parse import quote, unquote
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "Documentation"
-COND = "Conditonal Statements"
 
 # (Path relative to Documentation, title), in learning order.
 PATH = [
-    ("Basics/syntax.md", "Basic Rules & Syntax"),
-    ("Basics/data_types.md", "Data Types"),
+    ("Introduction/README.md", "Introduction to C"),
+    ("Basics/syntax.md", "Basic rules and syntax"),
+    ("Basics/data_types.md", "Data types"),
     ("Variables/variables.md", "Variables"),
     ("Variables/constants.md", "Constants"),
     ("Basics/operators.md", "Operators"),
-    (f"{COND}/statements.md", "Conditional Statements"),
-    (f"{COND}/loops.md", "Loops"),
+    ("Conditonal Statements/statements.md", "Conditionals"),
+    ("Conditonal Statements/loops.md", "Loops"),
     ("Functions/functions.md", "Functions"),
-    ("Functions/parameters.md", "Parameter Passing"),
+    ("Functions/parameters.md", "Parameter passing"),
     ("Functions/recursion.md", "Recursion"),
-    ("Functions/inline_functions.md", "Inline Functions"),
-    ("Functions/nested_functions.md", "Nested Functions (GCC)"),
-    ("cheatsheet.md", "Cheatsheet"),
+    ("Functions/inline_functions.md", "Inline functions"),
+    ("Functions/nested_functions.md", "Nested functions (GCC)"),
+    ("Arrays and Strings/arrays.md", "Arrays"),
+    ("Arrays and Strings/multidimensional_arrays.md", "Multidimensional arrays"),
+    ("Arrays and Strings/strings.md", "Strings"),
+    ("Arrays and Strings/string_functions.md", "String functions"),
+    ("Pointers/pointers.md", "Pointers"),
+    ("Pointers/pointer_arithmetic.md", "Pointer arithmetic"),
+    ("Pointers/double_pointer.md", "Double pointers"),
+    ("Pointers/function_pointer.md", "Function pointers"),
+    ("Structures/structures.md", "Structures"),
+    ("Structures/unions.md", "Unions"),
+    ("Structures/enums.md", "Enums"),
+    ("Miscellaneous/Memory Management/memory_layout.md", "Memory layout"),
+    ("Miscellaneous/Memory Management/dynamic_memory_allocation.md", "Dynamic allocation"),
+    ("Miscellaneous/File Handling/file_handling.md", "File handling"),
+    ("Miscellaneous/File Handling/reading_content_of_file.md", "Reading files"),
+    ("Miscellaneous/File Handling/read_write_structures_file.md", "Binary records"),
+    ("Miscellaneous/File Handling/eof_and_file_deletion.md", "EOF and file deletion"),
+    ("Miscellaneous/Header Files/header_files.md", "Header files"),
+    ("Miscellaneous/Header Files/time_h.md", "Time library"),
+    ("Miscellaneous/Preprocessor/c_preprocessors.md", "Preprocessor"),
+    ("Miscellaneous/Preprocessor/macros.md", "Macros"),
+    ("Miscellaneous/Storage Classes/storage_classes.md", "Storage classes"),
+    ("Miscellaneous/Linkage/internal_and_external_linkage.md", "Linkage"),
+    ("Miscellaneous/Error Handling/error_handling.md", "Error handling"),
+    ("Miscellaneous/Error Handling/goto_exception_handling.md", "Cleanup with goto"),
+    ("Miscellaneous/Error Handling/divide_by_zero.md", "Division by zero"),
+    ("Advanched Concepts/variadic_functions.md", "Variadic functions"),
+    ("Advanched Concepts/generic_keyword.md", "Generic selection"),
+    ("Advanched Concepts/multithreading.md", "Multithreading"),
+    ("Advanched Concepts/signals.md", "Signals"),
+    ("Advanched Concepts/input_output_system_calls.md", "POSIX file I/O"),
+    ("Advanched Concepts/socket_programming.md", "Socket programming"),
+    ("cheatsheet.md", "C cheatsheet"),
 ]
 START, END = "<!-- nav:start -->", "<!-- nav:end -->"
 
 
 def rel(src, dst):
     import os
-    return quote(os.path.relpath(dst, src.parent))
+    return quote(os.path.relpath(dst, src.parent).replace(os.sep, "/"))
 
 
 def with_nav(i):
@@ -71,7 +103,7 @@ def anchors(md):
 
 def check():
     bad, total = [], 0
-    for md in ROOT.rglob("*.md"):
+    for md in [ROOT / "README.md", *DOCS.rglob("*.md")]:
         body = re.sub(r"```.*?```", "", md.read_text(encoding="utf-8"), flags=re.S)
         for url in re.findall(r"\]\(([^)\s]+)\)", body):
             if re.match(r"[a-z]+:", url):
@@ -79,11 +111,11 @@ def check():
             total += 1
             path, _, frag = url.partition("#")
             if path.startswith("/"):
-                target = ROOT.parent / unquote(path).lstrip("/")
+                target = ROOT / unquote(path).lstrip("/")
             else:
                 target = md.parent / unquote(path) if path else md
             if not target.exists() or (frag and unquote(frag) not in anchors(target)):
-                bad.append(f"{md.relative_to(ROOT.parent)}: {url}")
+                bad.append(f"{md.relative_to(ROOT)}: {url}")
     print(f"{total} local links checked, {len(bad)} broken")
     print("\n".join(bad))
     return bad

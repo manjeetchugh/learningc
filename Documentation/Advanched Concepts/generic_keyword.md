@@ -33,3 +33,11 @@ int main(void) {
 Output `String`, `Integer`, `Others` on separate lines. Select a function designator instead of a string to dispatch to typed functions.
 
 Each association must have a distinct compatible type. Keep selections simple for readable diagnostics and maintenance.
+
+<!-- nav:start -->
+
+---
+
+**Step 41 of 46** · ⬅️ [Variadic functions](variadic_functions.md) · 🏠 [All topics](../../README.md) · [Next: Multithreading](multithreading.md) ➡️
+
+<!-- nav:end -->

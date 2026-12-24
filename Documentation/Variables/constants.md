@@ -44,7 +44,6 @@ A `const` object follows scope rules. A macro remains defined until `#undef` or 
 
 ---
 
-**Step 4 of 13** · ⬅️ [Variables](variables.md) · 🏠 [All topics](../../README.md) · [Next: Operators](../Basics/operators.md) ➡️
+**Step 5 of 46** · ⬅️ [Variables](variables.md) · 🏠 [All topics](../../README.md) · [Next: Operators](../Basics/operators.md) ➡️
 
 <!-- nav:end -->
-

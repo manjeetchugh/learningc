@@ -283,6 +283,6 @@ Converts a value to another data type.
 
 ---
 
-**Step 5 of 13** · ⬅️ [Constants](../Variables/constants.md) · 🏠 [All topics](../../README.md) · [Next: Conditional Statements](../Conditonal%20Statements/statements.md) ➡️
+**Step 6 of 46** · ⬅️ [Constants](../Variables/constants.md) · 🏠 [All topics](../../README.md) · [Next: Conditionals](../Conditonal%20Statements/statements.md) ➡️
 
 <!-- nav:end -->

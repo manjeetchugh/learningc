@@ -93,3 +93,11 @@ int main(void) {
 ```
 
 This formula requires an array in scope. It does not work on a pointer parameter.
+
+<!-- nav:start -->
+
+---
+
+**Step 14 of 46** · ⬅️ [Nested functions (GCC)](../Functions/nested_functions.md) · 🏠 [All topics](../../README.md) · [Next: Multidimensional arrays](multidimensional_arrays.md) ➡️
+
+<!-- nav:end -->

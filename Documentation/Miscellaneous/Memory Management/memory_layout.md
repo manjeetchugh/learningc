@@ -88,3 +88,11 @@ int main(void) {
 ```
 
 Release `malloc()` and `calloc()` allocations with `free()`. Avoid overwriting the last pointer to a live allocation.
+
+<!-- nav:start -->
+
+---
+
+**Step 25 of 46** · ⬅️ [Enums](../../Structures/enums.md) · 🏠 [All topics](../../../README.md) · [Next: Dynamic allocation](dynamic_memory_allocation.md) ➡️
+
+<!-- nav:end -->

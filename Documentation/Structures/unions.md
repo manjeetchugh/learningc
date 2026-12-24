@@ -116,3 +116,11 @@ C11 anonymous union members are accessible through the containing object. A name
 
 > [!CAUTION]
 > Reading a different member can produce implementation-dependent results or invalid representations.
+
+<!-- nav:start -->
+
+---
+
+**Step 23 of 46** · ⬅️ [Structures](structures.md) · 🏠 [All topics](../../README.md) · [Next: Enums](enums.md) ➡️
+
+<!-- nav:end -->

@@ -123,3 +123,11 @@ int main(void) {
 
 > [!NOTE]
 > Signal numbers vary. Use symbolic names. POSIX prohibits catching, blocking or ignoring `SIGKILL` and `SIGSTOP`.
+
+<!-- nav:start -->
+
+---
+
+**Step 43 of 46** · ⬅️ [Multithreading](multithreading.md) · 🏠 [All topics](../../README.md) · [Next: POSIX file I/O](input_output_system_calls.md) ➡️
+
+<!-- nav:end -->

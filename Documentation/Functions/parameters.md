@@ -48,7 +48,6 @@ Check pointers before dereferencing. Use `const` pointers to const data when mut
 
 ---
 
-**Step 9 of 13** · ⬅️ [Functions](functions.md) · 🏠 [All topics](../../README.md) · [Next: Recursion](recursion.md) ➡️
+**Step 10 of 46** · ⬅️ [Functions](functions.md) · 🏠 [All topics](../../README.md) · [Next: Recursion](recursion.md) ➡️
 
 <!-- nav:end -->
-

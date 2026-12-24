@@ -71,3 +71,11 @@ int main(void) {
 
 > [!CAUTION]
 > Arguments can be evaluated more than once. Avoid side effects such as `min(i++, j++)`. Use an inline function when appropriate.
+
+<!-- nav:start -->
+
+---
+
+**Step 34 of 46** · ⬅️ [Preprocessor](c_preprocessors.md) · 🏠 [All topics](../../../README.md) · [Next: Storage classes](../Storage%20Classes/storage_classes.md) ➡️
+
+<!-- nav:end -->

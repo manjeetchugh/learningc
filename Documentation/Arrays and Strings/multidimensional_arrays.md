@@ -110,3 +110,11 @@ void printArray(int arr[][3][2], int depth) {
 ```
 
 Each index selects a layer, row or column respectively.
+
+<!-- nav:start -->
+
+---
+
+**Step 15 of 46** · ⬅️ [Arrays](arrays.md) · 🏠 [All topics](../../README.md) · [Next: Strings](strings.md) ➡️
+
+<!-- nav:end -->
