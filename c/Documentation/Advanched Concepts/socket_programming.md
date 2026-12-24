@@ -1,6 +1,6 @@
 # Socket Programming in C
 
-Socket programming enables communication between processes using sockets. A server listens at an address and port, and a client initiates a connection. This client-server model is used in applications such as messaging and streaming.
+A server listens at an address and port. A client connects to exchange data.
 
 ## Components of Socket Programming
 
@@ -13,7 +13,7 @@ A socket is a communication endpoint. An IPv4 endpoint can be written as an addr
 
 ## Server and Client Workflow
 
-The server creates a socket, optionally sets options, binds an address, listens, and accepts a connection. The client creates a socket and connects to the server. Both sides can exchange data and close their sockets.
+Server: `socket()` → `bind()` → `listen()` → `accept()`. Client: `socket()` → `connect()`. Both use `send()`, `recv()` and `close()`.
 
 | Function | Purpose |
 | --- | --- |
