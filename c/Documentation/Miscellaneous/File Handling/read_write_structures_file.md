@@ -1,90 +1,23 @@
-# Read/Write Structures From/to a File in C
+# Read and Write Structures in C
 
-`fwrite()` and `fread()` write and read blocks of binary data. They can store and retrieve structures without converting their fields to text.
+`fwrite()` and `fread()` transfer object representations without text conversion.
 
-> [!NOTE]
-> Raw structures preserve the implementation's object representation, including possible padding. Layout, type sizes, and byte order can vary across systems. Use a defined portable format for data interchange.
-
-## Binary File Modes
-
-| Mode | Purpose |
+| Mode | Use |
 | --- | --- |
-| `rb` | Open an existing file for binary reading |
-| `wb` | Open for binary writing, creating or truncating the file |
-| `ab` | Append binary data, creating the file if needed |
+| `rb` | Read binary |
+| `wb` | Create or truncate for binary writing |
+| `ab` | Append binary data |
 
-## Example
-
-The following program writes a student record and reads it back.
-
-```c
-#include <stdio.h>
-
-struct Student {
-    int id;
-    char name[20];
-    float marks;
-};
-
-int main(void) {
-    struct Student s1 = {101, "Rahul", 89.5f};
-    struct Student s2;
-    FILE *fp = fopen("student.dat", "wb");
-    if (fp == NULL) {
-        perror("student.dat");
-        return 1;
-    }
-
-    size_t written = fwrite(&s1, sizeof s1, 1, fp);
-    int closed = fclose(fp);
-    if (written != 1 || closed == EOF) {
-        fprintf(stderr, "Write failed.\n");
-        return 1;
-    }
-
-    fp = fopen("student.dat", "rb");
-    if (fp == NULL) {
-        perror("student.dat");
-        return 1;
-    }
-
-    size_t count = fread(&s2, sizeof s2, 1, fp);
-    closed = fclose(fp);
-    if (count != 1 || closed == EOF) {
-        fprintf(stderr, "Read failed.\n");
-        return 1;
-    }
-
-    printf("ID: %d\nName: %s\nMarks: %.1f\n", s2.id, s2.name, s2.marks);
-    return 0;
-}
-```
-
-**Output**
-
-```text
-ID: 101
-Name: Rahul
-Marks: 89.5
-```
-
-## Syntax and Parameters
+## Syntax
 
 ```c
 size_t fwrite(const void *ptr, size_t size, size_t nmemb, FILE *stream);
 size_t fread(void *ptr, size_t size, size_t nmemb, FILE *stream);
 ```
 
-- `ptr` points to the source or destination memory.
-- `size` is the size of each element in bytes, often `sizeof(struct person)`.
-- `nmemb` is the number of elements.
-- `stream` is the open file stream.
+`ptr` points to the buffer, `size` is bytes per element and `nmemb` is the element count. Both functions return the number of complete elements transferred.
 
-Both functions return the number of complete elements written or read.
-
-## Writing Structures with fwrite()
-
-Open the file in `"wb"` or `"ab"` mode and write the structure's bytes to the stream.
+## Write
 
 ```c
 #include <stdio.h>
@@ -115,15 +48,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-Contents of the structure written successfully
-```
-
-## Reading Structures with fread()
-
-Open the file in `"rb"` mode to read records. The following example writes multiple records using `"wb+"`, then rewinds the stream before reading them.
+## Read
 
 ```c
 #include <stdio.h>
@@ -174,14 +99,50 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-Reading records:
-ID: 1, Name: Rohan Sharma
-ID: 2, Name: Amit Verma
-ID: 3, Name: Neha Singh
-```
-
 > [!IMPORTANT]
-> Check the element counts returned by `fread()` and `fwrite()` before using the data. A short read can indicate end of file or an error.
+> Check returned counts before using records. A short read can indicate EOF or an error. Raw structure layout, padding and byte order vary across systems. Define a portable format for interchange.
+
+## Example
+
+```c
+#include <stdio.h>
+
+struct Student {
+    int id;
+    char name[20];
+    float marks;
+};
+
+int main(void) {
+    struct Student s1 = {101, "Rahul", 89.5f};
+    struct Student s2;
+    FILE *fp = fopen("student.dat", "wb");
+    if (fp == NULL) {
+        perror("student.dat");
+        return 1;
+    }
+
+    size_t written = fwrite(&s1, sizeof s1, 1, fp);
+    int closed = fclose(fp);
+    if (written != 1 || closed == EOF) {
+        fprintf(stderr, "Write failed.\n");
+        return 1;
+    }
+
+    fp = fopen("student.dat", "rb");
+    if (fp == NULL) {
+        perror("student.dat");
+        return 1;
+    }
+
+    size_t count = fread(&s2, sizeof s2, 1, fp);
+    closed = fclose(fp);
+    if (count != 1 || closed == EOF) {
+        fprintf(stderr, "Read failed.\n");
+        return 1;
+    }
+
+    printf("ID: %d\nName: %s\nMarks: %.1f\n", s2.id, s2.name, s2.marks);
+    return 0;
+}
+```
