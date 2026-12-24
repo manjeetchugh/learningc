@@ -78,7 +78,7 @@ These are formatting variations, not separate data types.
 
 ## Escape Sequences in C
 
-Escape sequences are special character combinations that begin with a backslash (`\`). They can represent special characters and control how text is displayed.
+Escape sequences begin with a backslash.
 
 | Escape Sequence | Meaning | Example Code | Output / Effect |
 |---|---|---|---|
@@ -116,16 +116,10 @@ int main(void) {
 }
 ```
 
-### Important Notes
+### Notes
 
-- **`\n`** and **`\t`** are among the most commonly used escape sequences.
-- **`\a`** may not produce an audible beep on modern systems.
-- **`\b`** and **`\r`** affect cursor positioning, so their visible results depend on the terminal.
-- **`\f`** and **`\v`** may not produce an obvious visual effect in modern terminals.
-- **`\\`**, **`\'`**, and **`\"`** are useful when you need to print special characters literally.
-- **`\?`** prints a question mark. In modern C, it is usually unnecessary to escape it.
-
-**Note:** The output shown for cursor-control characters is illustrative. Actual behavior may vary between terminals, IDE consoles, and operating systems.
+- Cursor-control effects depend on the terminal.
+- `printf()` promotes `float` to `double`. For `scanf()`, use `%f` with `float *` and `%lf` with `double *`.
 
 <!-- nav:start -->
 
