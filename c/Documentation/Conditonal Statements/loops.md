@@ -2,13 +2,11 @@
 
 **Loops** repeatedly execute a block of code while a condition is satisfied. C provides three main loop types: **for**, **while**, and **do-while**. They reduce code repetition and can be controlled with `break` and `continue` statements.
 
-
 ---
 
 ## Loop Types Comparison
 
 <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/af708ba5-d1ee-4a49-adc1-bcc988db17a1" />
-
 
 ---
 
@@ -23,7 +21,6 @@
 ## 1. for Loop
 
 An **entry-controlled loop** that checks the condition before executing the body.
-
 
 ### Syntax
 
