@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Rebuild doc navigation and check local links.
 
-Add new topics to PATH and c/README.md, then run:
+Add new topics to PATH and README.md, then run:
     python3 tools/update_docs.py
 Use --check to skip navigation updates.
 """
@@ -10,11 +10,11 @@ import sys
 from pathlib import Path
 from urllib.parse import quote, unquote
 
-ROOT = Path(__file__).resolve().parent.parent / "c"
+ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "Documentation"
 COND = "Conditonal Statements"
 
-# (Path relative to c/Documentation, title), in learning order.
+# (Path relative to Documentation, title), in learning order.
 PATH = [
     ("Basics/syntax.md", "Basic Rules & Syntax"),
     ("Basics/data_types.md", "Data Types"),
