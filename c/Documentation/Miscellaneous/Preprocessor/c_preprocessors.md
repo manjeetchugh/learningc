@@ -1,30 +1,13 @@
-# C Preprocessors
+# C Preprocessor
 
-The C preprocessor processes source code before compilation. It handles macro expansion, header inclusion, and conditional compilation, then passes the resulting source to the compiler.
+The preprocessor expands macros, includes headers and selects conditional code before compilation.
 
-It supports directives such as `#define`, `#undef`, `#include`, `#if`, `#ifdef`, `#ifndef`, `#pragma`, `#error`, and `#line`.
-
-## Working of the C Preprocessor
-
-The source file is first processed by the preprocessor. It expands macros, includes header contents, and processes conditional directives. The resulting preprocessed source is then sent to the compiler.
-
-## Types of C Preprocessor Directives
-
-### 1. Macros
-
-Macros define constants or substitutions that expand during preprocessing.
-
-- `#define` creates a macro.
-- `#undef` removes a previously defined macro.
-
-**Syntax**
+## Define and remove macros
 
 ```c
 #define token replacement_text
 #undef token
 ```
-
-`token` is the macro name and `replacement_text` is the text substituted during expansion.
 
 ```c
 #include <stdio.h>
@@ -39,24 +22,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-0
-1
-2
-3
-4
-```
-
-Before compilation, the preprocessor replaces `LIMIT` with its replacement text, `5`.
-
-> [!NOTE]
-> A macro definition ends at the end of the directive line. A semicolon in the definition becomes part of the replacement text.
-
-C also provides predefined macros such as `__FILE__`, `__LINE__`, `__DATE__`, and `__TIME__` for source and translation information.
-
-The following example illustrates removing a macro.
+A directive ends at the newline. A trailing semicolon becomes part of the replacement text.
 
 ```c
 #include <stdio.h>
@@ -70,14 +36,7 @@ int main(void) {
 }
 ```
 
-> [!WARNING]
-> If the loop condition used `i < LIMIT` after `#undef LIMIT`, the compiler would diagnose the undeclared identifier.
-
-### 2. Macros with Arguments
-
-Function-like macros accept arguments and substitute them into replacement text during preprocessing.
-
-**Syntax**
+## Function-like macros
 
 ```c
 #define MACRO_NAME(arg1, arg2) replacement_text
@@ -95,29 +54,16 @@ int main(void) {
 }
 ```
 
-**Output**
+Parenthesize parameters and the full expression. Avoid arguments with side effects.
 
-```text
-50
-```
-
-`AREA(a, b)` expands to `((a) * (b))`. The resulting expression is evaluated according to normal C rules.
-
-> [!CAUTION]
-> Parenthesize macro parameters and the full expression where appropriate. Arguments may be evaluated more than once in some macros, so avoid arguments with side effects unless the expansion is understood.
-
-### 3. File Inclusion
-
-The `#include` directive includes content from a header or other file. It supports system and user-defined headers and helps organize reusable code.
-
-**Syntax**
+## Include files
 
 ```c
 #include <file_name>
 #include "filename"
 ```
 
-The angle-bracket form searches implementation-defined system locations. The quoted form typically searches a location associated with the including file first, then uses the system search path.
+Quotes typically search the source location first. Angle brackets use system search paths.
 
 ```c
 #include <stdio.h>
@@ -128,19 +74,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-Hello World
-```
-
-### 4. Conditional Compilation
-
-Conditional compilation selects which source lines are included based on preprocessor conditions. It is commonly used for platform-specific code, debugging, and optional features.
-
-Directives include `#if`, `#ifdef`, `#ifndef`, `#elif`, `#else`, and `#endif`.
-
-**Syntax**
+## Conditional compilation
 
 ```c
 #if condition
@@ -151,8 +85,6 @@ Directives include `#if`, `#ifdef`, `#ifndef`, `#elif`, `#else`, and `#endif`.
     /* Default code */
 #endif
 ```
-
-The `#endif` directive closes a conditional started by `#if`, `#ifdef`, or `#ifndef`.
 
 ```c
 #include <stdio.h>
@@ -178,41 +110,20 @@ int main(void) {
 }
 ```
 
-**Output**
+## Other directives
 
-```text
-PI is defined
-Square is not defined
-```
-
-Since `PI` is defined, the first branch is selected. The second conditional checks whether `SQUARE` is undefined.
-
-### 5. Other Directives
-
-#### #pragma
-
-The `#pragma` directive supplies instructions to the implementation, such as compiler-specific settings for warnings or alignment. Support and behavior depend on the compiler. Standard C also specifies certain pragmas.
-
-#### #error
-
-The `#error` directive requires a diagnostic with a custom message. It is commonly used in conditional compilation to reject unsupported configurations.
+| Directive | Purpose |
+| --- | --- |
+| `#pragma` | Implementation instructions or standard pragmas |
+| `#error` | Require a diagnostic |
+| `#line` | Set presumed source line and optional filename |
 
 ```c
 #error "Error message"
 ```
 
-#### #line
-
-The `#line` directive changes the presumed line number and optionally the filename used in diagnostics and predefined macros. It is useful for code generators.
-
 ```c
 #line 100 "generated.c"
 ```
 
-## Important Points About C Preprocessors
-
-- Preprocessor directives begin with `#`, allowing leading whitespace.
-- They are processed before the later stages of compilation.
-- Directives generally do not need a terminating semicolon.
-- They can modify the source seen by the compiler.
-- Common uses include constants, reusable substitutions, header inclusion, and conditional code selection.
+Predefined macros include `__FILE__`, `__LINE__`, `__DATE__` and `__TIME__`.
