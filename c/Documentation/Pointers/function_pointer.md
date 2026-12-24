@@ -84,7 +84,7 @@ Function pointers refer to functions and have restrictions that differ from obje
 - They require compatible return and parameter types when called.
 - They can point to different functions with matching signatures.
 - Standard C does not support arithmetic on function pointers, including increment and decrement.
-- Arrays of function pointers can be used to build function tables.
+- Arrays of function pointers can build function tables.
 
 ## Applications with Examples
 
@@ -132,7 +132,7 @@ The `calc()` function accepts a function pointer as a parameter, allowing differ
 
 ### Emulate Member Functions in a Structure
 
-A C structure can contain data members and function pointers. These pointers can be used to call assigned functions with a pointer to the structure.
+A C structure can contain data members and function pointers. These pointers can call assigned functions with a pointer to the structure.
 
 ```c
 #include <stdio.h>
@@ -191,7 +191,7 @@ The program stores function pointers (`set`, `area`, and `show`) inside the `Rec
 
 ### Array of Function Pointers
 
-An array of function pointers can be used to select from a set of functions dynamically.
+An array of function pointers can select from a set of functions dynamically.
 
 ```c
 #include <stdio.h>
