@@ -175,8 +175,13 @@ int main(void) {
 <details>
  <summary>[OPTIONAL] Constants</summary>
     
- [Constants](/c/Documentation/Variables/constants.md) 
+ [Constants](constants.md) 
     </details>
 
-## Now that you have learn about variables, check out [Functions in C](/c/Documentation/Functions/functions.md)
- 
+<!-- nav:start -->
+
+---
+
+**Step 3 of 13** · ⬅️ [Data Types](../Basics/data_types.md) · 🏠 [All topics](../../README.md) · [Next: Constants](constants.md) ➡️
+
+<!-- nav:end -->

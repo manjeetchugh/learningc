@@ -83,3 +83,11 @@ int main() {
 
 > [!IMPORTANT]
 > C does not support true pass-by-reference. **C always passes arguments by value.** When a pointer is passed, the function receives a copy of the address. Dereferencing that pointer allows the function to modify the original object.
+
+<!-- nav:start -->
+
+---
+
+**Step 9 of 13** · ⬅️ [Functions](functions.md) · 🏠 [All topics](../../README.md) · [Next: Recursion](recursion.md) ➡️
+
+<!-- nav:end -->

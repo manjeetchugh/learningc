@@ -238,3 +238,11 @@ Both examples print `Hello` five times, but the loop-based approach is easier to
 
 > [!TIP]
 > Choose a `for` loop when the number of iterations is known, a `while` loop when repetition depends on a condition, and a `do-while` loop when the body must execute at least once.
+
+<!-- nav:start -->
+
+---
+
+**Step 7 of 13** · ⬅️ [Conditional Statements](statements.md) · 🏠 [All topics](../../README.md) · [Next: Functions](../Functions/functions.md) ➡️
+
+<!-- nav:end -->

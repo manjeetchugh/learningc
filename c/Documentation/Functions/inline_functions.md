@@ -90,3 +90,11 @@ An **inline function** is declared using the `inline` keyword, which suggests th
 
 > [!WARNING]
 > In standard C, `inline` has specific linkage rules. A standalone `inline` definition may not provide the external definition required by other translation units. Using `static inline` is often suitable for functions restricted to a single source file.
+
+<!-- nav:start -->
+
+---
+
+**Step 11 of 13** · ⬅️ [Recursion](recursion.md) · 🏠 [All topics](../../README.md) · [Next: Nested Functions (GCC)](nested_functions.md) ➡️
+
+<!-- nav:end -->

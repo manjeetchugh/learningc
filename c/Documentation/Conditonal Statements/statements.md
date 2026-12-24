@@ -214,3 +214,11 @@ The conditional operator is a shorthand alternative to a simple `if-else` statem
 | `if-else-if` ladder | Checks multiple conditions sequentially |
 | `switch` | Selects a case based on an expression's value |
 | Ternary (`?:`) | Selects between two expressions |
+
+<!-- nav:start -->
+
+---
+
+**Step 6 of 13** · ⬅️ [Operators](../Basics/operators.md) · 🏠 [All topics](../../README.md) · [Next: Loops](loops.md) ➡️
+
+<!-- nav:end -->

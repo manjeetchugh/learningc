@@ -307,3 +307,11 @@ int result = add(10, 20);  // 10 and 20 are arguments
 | **With Return** | `int getValue(void) { return 42; }` |
 
 ---
+
+<!-- nav:start -->
+
+---
+
+**Step 8 of 13** · ⬅️ [Loops](../Conditonal%20Statements/loops.md) · 🏠 [All topics](../../README.md) · [Next: Parameter Passing](parameters.md) ➡️
+
+<!-- nav:end -->

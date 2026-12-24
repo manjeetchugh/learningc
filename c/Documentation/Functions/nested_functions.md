@@ -179,3 +179,11 @@ A nested function that accesses variables from its enclosing function must not b
 
 > [!TIP]
 > For portable C programs, define functions at file scope and pass the required variables as arguments. Use GCC nested functions only when you specifically need the extension and understand its limitations.
+
+<!-- nav:start -->
+
+---
+
+**Step 12 of 13** · ⬅️ [Inline Functions](inline_functions.md) · 🏠 [All topics](../../README.md) · [Next: Cheatsheet](../cheatsheet.md) ➡️
+
+<!-- nav:end -->

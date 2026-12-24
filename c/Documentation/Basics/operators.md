@@ -278,3 +278,11 @@ Converts a value to another data type.
 
 > [!TIP]
 > Understanding operators is essential for writing conditions, loops, functions, pointer operations, and efficient C programs. Practice each category with small programs to understand how the operators behave.
+
+<!-- nav:start -->
+
+---
+
+**Step 5 of 13** · ⬅️ [Constants](../Variables/constants.md) · 🏠 [All topics](../../README.md) · [Next: Conditional Statements](../Conditonal%20Statements/statements.md) ➡️
+
+<!-- nav:end -->

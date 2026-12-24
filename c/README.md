@@ -6,6 +6,8 @@ This folder contains C programs created while learning and practicing the fundam
 
 ## 📚 Table of Contents
 
+Follow the steps in order, from basics to advanced. Each page links to the previous and next one.
+
 <details>
 <summary><b>1. Introduction to C</b></summary>
 
@@ -22,33 +24,41 @@ This folder contains C programs created while learning and practicing the fundam
 <details>
 <summary><b>2.1 Basic Rules and Syntax</b></summary>
 
-- [Basic Rules and Syntax](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Basics/syntax.md)
+- [Basic Rules and Syntax](Documentation/Basics/syntax.md)
+- [Semicolon Rules](Documentation/Basics/syntax.md#statements-that-require-a-semicolon)
+- [Keywords](Documentation/Basics/syntax.md#c-programming-keywords)
 
 </details>
-
 <details>
 <summary><b>2.2 Data Types</b></summary>
 
-- [Data Types](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Basics/data_types.md)
+- [Data Types](Documentation/Basics/data_types.md)
+- [Primitive Types](Documentation/Basics/data_types.md#1-primitive-data-types)
+- [Derived Types](Documentation/Basics/data_types.md#2-derived-data-types)
+- [User-Defined Types](Documentation/Basics/data_types.md#3-user-defined-data-types)
+- [Type Modifiers](Documentation/Basics/data_types.md#type-modifiers)
+- [Type Conversion](Documentation/Basics/data_types.md#type-conversion-in-c)
 
 </details>
-
 <details>
-<summary><b>2.3 Variables</b></summary>
+<summary><b>2.3 Variables and Constants</b></summary>
 
-- [Variables](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Variables/variables.md)
+- [Variables](Documentation/Variables/variables.md)
+- [Scope of Variables](Documentation/Variables/variables.md#scope-of-variables-in-c)
+- [Constants](Documentation/Variables/constants.md)
 
 </details>
-
 <details>
 <summary><b>2.4 Operators</b></summary>
 
-- [Operators](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Basics/operators.md)
-- [Arithmetic Operators](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Basics/operators.md#arithmeticoperators)
-- [Relational Operators](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Basics/operators.md#relationaloperators)
-- [Logical Operators](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Basics/operators.md#logicaloperators)
-- [Assignment Operators](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Basics/operators.md#assignmentoperators)
-- [Bitwise Operators](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Basics/operators.md#bitwiseoperators)
+- [Operators](Documentation/Basics/operators.md)
+- [Arithmetic Operators](Documentation/Basics/operators.md#arithmetic-operators)
+- [Relational Operators](Documentation/Basics/operators.md#relational-operators)
+- [Logical Operators](Documentation/Basics/operators.md#logical-operators)
+- [Bitwise Operators](Documentation/Basics/operators.md#bitwise-operators)
+- [Assignment Operators](Documentation/Basics/operators.md#assignment-operators)
+- [Increment and Decrement](Documentation/Basics/operators.md#increment-and-decrement-operators)
+- [Special Operators](Documentation/Basics/operators.md#special-operators)
 
 </details>
 
@@ -60,23 +70,25 @@ This folder contains C programs created while learning and practicing the fundam
 <details>
 <summary><b>3.1 Conditional Statements</b></summary>
 
-- [Conditional Statements](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Conditonal%20Statements/statements.md#conditional-statement-types)
-- [If Statement](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Conditonal%20Statements/statements.md#1-if-statement)
-- [If-Else Statement](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Conditonal%20Statements/statements.md#2-if-else-statement)
-- [Nested If-Else Statement](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Conditonal%20Statements/statements.md)
-- [Switch Statement](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Conditonal%20Statements/statements.md)
+- [Conditional Statements](Documentation/Conditonal%20Statements/statements.md)
+- [If Statement](Documentation/Conditonal%20Statements/statements.md#1-if-statement)
+- [If-Else Statement](Documentation/Conditonal%20Statements/statements.md#2-if-else-statement)
+- [Nested If-Else Statement](Documentation/Conditonal%20Statements/statements.md#3-nested-if-else-statement)
+- [If-Else-If Ladder](Documentation/Conditonal%20Statements/statements.md#4-if-else-if-ladder)
+- [Switch Statement](Documentation/Conditonal%20Statements/statements.md#5-switch-statement)
+- [Ternary Operator](Documentation/Conditonal%20Statements/statements.md#6-conditional-operator-ternary)
 
 </details>
-
 <details>
 <summary><b>3.2 Loops</b></summary>
 
-- [Loops](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Conditonal%20Statements/loops.md)
-- [For Loop](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Conditonal%20Statements/loops.md)
-- [While Loop](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Conditonal%20Statements/loops.md)
-- [Do-While Loop](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Conditonal%20Statements/loops.md)
-- [Break Statement](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Conditonal%20Statements/loops.md)
-- [Continue Statement](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Conditonal%20Statements/loops.md)
+- [Loops](Documentation/Conditonal%20Statements/loops.md)
+- [For Loop](Documentation/Conditonal%20Statements/loops.md#1-for-loop)
+- [While Loop](Documentation/Conditonal%20Statements/loops.md#2-while-loop)
+- [Do-While Loop](Documentation/Conditonal%20Statements/loops.md#3-do-while-loop)
+- [Infinite Loops](Documentation/Conditonal%20Statements/loops.md#4-infinite-loops)
+- [Break Statement](Documentation/Conditonal%20Statements/loops.md#break-statement)
+- [Continue Statement](Documentation/Conditonal%20Statements/loops.md#continue-statement)
 
 </details>
 
@@ -85,20 +97,21 @@ This folder contains C programs created while learning and practicing the fundam
 <details>
 <summary><b>4. Functions</b></summary>
 
-- [Functions in C](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Functions/functions.md)
-- [Function Declaration](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Functions/functions.md)
-- [Function Definition](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Functions/functions.md)
-- [Function Calling](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Functions/functions.md)
-- [Function Arguments](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Functions/functions.md)
-- [Return Values](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Functions/functions.md)
-- [Recursion](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/Functions/recursion.md)
+- [Functions in C](Documentation/Functions/functions.md)
+- [Declaration, Definition and Calling](Documentation/Functions/functions.md#function-declaration-definition-and-calling)
+- [Types of Functions](Documentation/Functions/functions.md#types-of-functions)
+- [Arguments and Return Values](Documentation/Functions/functions.md#four-types-of-user-defined-functions)
+- [Parameter Passing](Documentation/Functions/parameters.md)
+- [Recursion](Documentation/Functions/recursion.md)
+- [Inline Functions](Documentation/Functions/inline_functions.md)
+- [Nested Functions (GCC)](Documentation/Functions/nested_functions.md)
 
 </details>
 
 <details>
 <summary><b>5. Quick Reference</b></summary>
 
-- [C Programming Cheatsheet](https://github.com/manjeetchugh/learningprogramming/blob/main/c/Documentation/cheatsheet.md)
+- [C Programming Cheatsheet](Documentation/cheatsheet.md)
 
 </details>
 

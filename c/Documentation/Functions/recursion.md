@@ -125,4 +125,12 @@ F(3)'s Stack Frame Removed
 
 > **Tip:** Use recursion for naturally recursive problems, but consider iteration for performance-critical code or deeply nested scenarios.
 
-give 
+give
+
+<!-- nav:start -->
+
+---
+
+**Step 10 of 13** · ⬅️ [Parameter Passing](parameters.md) · 🏠 [All topics](../../README.md) · [Next: Inline Functions](inline_functions.md) ➡️
+
+<!-- nav:end -->

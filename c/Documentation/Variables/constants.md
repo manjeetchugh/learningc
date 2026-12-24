@@ -63,3 +63,11 @@ int main() {
 | Example: `const int MAX = 100;` | Example: `#define MAX 100` |
 
 **Best practice:** Prefer `const` for typed, read-only variables. Use `#define` when a preprocessor macro is appropriate.
+
+<!-- nav:start -->
+
+---
+
+**Step 4 of 13** · ⬅️ [Variables](variables.md) · 🏠 [All topics](../../README.md) · [Next: Operators](../Basics/operators.md) ➡️
+
+<!-- nav:end -->

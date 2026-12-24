@@ -189,6 +189,10 @@ char character = 'a';
 ```
 </details>
 
-## Now that you have learnt syntax of C,Check out
- -  ### [Variables in C](../Variables/variables.md)
- - [a juicy cheatsheet](cheatsheet.md)
+<!-- nav:start -->
+
+---
+
+**Step 1 of 13** · 🏠 [All topics](../../README.md) · [Next: Data Types](data_types.md) ➡️
+
+<!-- nav:end -->

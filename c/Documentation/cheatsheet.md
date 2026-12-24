@@ -127,3 +127,11 @@ int main(void) {
 - **`\?`** prints a question mark. In modern C, it is usually unnecessary to escape it.
 
 **Note:** The output shown for cursor-control characters is illustrative. Actual behavior may vary between terminals, IDE consoles, and operating systems.
+
+<!-- nav:start -->
+
+---
+
+**Step 13 of 13** · ⬅️ [Nested Functions (GCC)](Functions/nested_functions.md) · 🏠 [All topics](../README.md)
+
+<!-- nav:end -->
