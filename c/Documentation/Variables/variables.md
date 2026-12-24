@@ -67,10 +67,20 @@ int main(void) {
 | Function prototype | Parameter names in a prototype |
 | Function | Labels within a function |
 
-```text
-Age: 20
-Height: 1.75
-Grade: A
+```c
+int global = 10;  // Global scope
+
+int main(void) {
+    int local = 20;  // Local scope
+
+    {
+        int local = 30;  // Shadows outer local
+        printf("%d\n", local);  // 30
+    }
+
+    printf("%d\n", local);  // 20
+    return 0;
+}
 ```
 
 In `printf`, use `%d` for `int`, `%c` for `char` and `%f` for floating arguments. In `scanf`, use `%f` for `float *` and `%lf` for `double *`.
