@@ -33,21 +33,42 @@ Values start at zero and increment by one unless explicitly assigned.
 
 ## Explicit values
 
-```text
-1
-3
-```
-
 ```c
 enum enum_name {
     n1 = val1, n2 = val2, n3
 };
 ```
 
+```c
+#include <stdio.h>
+
+enum enm {
+    a = 3, b = 2, c
+};
+
+int main(void) {
+    enum enm v1 = a;
+    enum enm v2 = b;
+    enum enm v3 = c;
+    printf("%d %d %d", (int)v1, (int)v2, (int)v3);
+    return 0;
+}
+```
+
 ## Type alias
 
-```text
-3 2 3
+```c
+#include <stdio.h>
+
+typedef enum direction {
+    EAST, NORTH, WEST, SOUTH
+} Dirctn;
+
+int main(void) {
+    Dirctn dir = NORTH;
+    printf("%d", (int)dir);
+    return 0;
+}
 ```
 
 The enum's compatible integer type and size depend on the implementation.
