@@ -68,7 +68,6 @@ return 0;
 | `<<` | Bitwise | Left Shift | `result = a << 2;` |
 | `>>` | Bitwise | Right Shift | `result = a >> 2;` |
 
-
  ## Naming Convention for Functions
 | Rule | Description | Valid Examples | Invalid Examples |
 |---|---|---|---|
