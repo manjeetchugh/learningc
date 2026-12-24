@@ -1,8 +1,26 @@
-# Function Pointer in C
+# Function Pointers in C
 
-A function pointer is a pointer that stores the address of a function, allowing the function to be called indirectly through the pointer. It provides flexibility in invoking functions dynamically.
+A function pointer stores a function's address. Use it for callbacks or runtime selection.
 
-Function pointers are commonly used to implement callback functions, event handling, and dynamic function selection. They are also useful in function tables, menu-driven programs, and achieving polymorphic behavior in C.
+## Declare and call
+
+```c
+return_type (*pointer_name)(parameter_types);
+```
+
+```c
+int (*fptr)(int, int);
+```
+
+```c
+pointer_name = &function_name;
+```
+
+```c
+pointer_name = function_name;
+```
+
+The parentheses distinguish a pointer to a function from a function returning a pointer. Use a compatible signature. Standard C does not allow function-pointer arithmetic.
 
 ```c
 #include <stdio.h>
@@ -24,75 +42,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-15
-```
-
-### Explanation
-
-The program defines a function `add()` and stores its address in the function pointer `fptr`. The function is then invoked through `fptr`, which calculates and prints the sum of the two integers.
-
-## Function Pointer Declaration
-
-Function pointers are declared according to the signature of the function they will point to.
-
-**Syntax**
-
-```c
-return_type (*pointer_name)(parameter_types);
-```
-
-| Component | Description |
-| --- | --- |
-| `return_type` | The type of value the function returns |
-| `parameter_types` | The types of the parameters the function takes |
-| `pointer_name` | The name of the function pointer |
-
-The parentheses around `pointer_name` are necessary. Without them, the declaration describes a function returning a pointer.
-
-A function pointer must have a compatible return type and parameter types. Declaring the correct signature allows the function to be called safely through the pointer.
-
-```c
-int (*fptr)(int, int);
-```
-
-This matches the signature of `add()` in the example above.
-
-## Initialization
-
-A function pointer can be initialized by assigning the address of a function.
-
-```c
-pointer_name = &function_name;
-```
-
-The address-of operator can also be omitted because a function name in this context is converted to a pointer to the function.
-
-```c
-pointer_name = function_name;
-```
-
-Assign a function with a compatible signature. An incompatible function pointer assignment requires a compiler diagnostic.
-
-## Properties
-
-Function pointers refer to functions and have restrictions that differ from object pointers.
-
-- They point to functions.
-- They require compatible return and parameter types when called.
-- They can point to different functions with matching signatures.
-- Standard C does not support arithmetic on function pointers, including increment and decrement.
-- Arrays of function pointers can build function tables.
-
-## Applications with Examples
-
-The following programs demonstrate common applications of function pointers.
-
-### Function Pointers as Arguments (Callbacks)
-
-One useful application is passing functions as arguments to other functions. This allows you to specify which function to call at runtime.
+## Callback
 
 ```c
 #include <stdio.h>
@@ -119,20 +69,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-15
-5
-```
-
-### Explanation
-
-The `calc()` function accepts a function pointer as a parameter, allowing different operations to be performed on the same input values. Passing `add()` or `subtract()` to `calc()` enables dynamic execution of the required function through the pointer.
-
-### Emulate Member Functions in a Structure
-
-A C structure can contain data members and function pointers. These pointers can call assigned functions with a pointer to the structure.
+## Function pointers in a structure
 
 ```c
 #include <stdio.h>
@@ -178,20 +115,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-Rectangle's Width: 10, Height: 5
-Rectangle Area: 50
-```
-
-### Explanation
-
-The program stores function pointers (`set`, `area`, and `show`) inside the `Rect` structure, allowing it to behave like an object with member functions. After initialization with `constructRect()`, these functions are called through the structure to set the dimensions, display them, and calculate the rectangle's area.
-
-### Array of Function Pointers
-
-An array of function pointers can select from a set of functions dynamically.
+## Function table
 
 ```c
 #include <stdio.h>
@@ -228,18 +152,4 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-Sum: 15
-Difference: 5
-Product: 50
-Divide: 2
-```
-
-### Explanation
-
-The program stores the addresses of `add()`, `sub()`, `mul()`, and `divd()` in an array of function pointers. Each function is called dynamically using an array index (`farr[i]`) to perform the required arithmetic operation on `x` and `y`, and the result is printed.
-
-> [!NOTE]
-> The division example returns -1 when the divisor is zero. In a larger program, use an error-reporting method that distinguishes errors from valid results.
+Arrays of function pointers support indexed selection. Check division by zero; use a distinct error channel if every numeric result is valid.
