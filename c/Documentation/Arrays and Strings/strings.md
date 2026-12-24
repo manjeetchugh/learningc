@@ -80,10 +80,6 @@ int main(void) {
 }
 ```
 
-```text
-Geeks
-```
-
 ```c
 #include <stdio.h>
 
@@ -101,15 +97,24 @@ int main(void) {
 }
 ```
 
-## Pass to a function
+```c
+#include <stdio.h>
 
-```text
-Geeks For Geeks
+int main(void) {
+    char str[20];
+
+    // Read the string, including spaces
+    if (fgets(str, sizeof str, stdin) == NULL) {
+        return 1;
+    }
+
+    // Display the string
+    printf("%s", str);
+    return 0;
+}
 ```
 
-Array parameters adjust to pointers. Pass the buffer capacity separately when modifying data.
-
-## String literals
+## Pass to a function
 
 ```c
 #include <stdio.h>
@@ -127,8 +132,25 @@ int main(void) {
 }
 ```
 
+Array parameters adjust to pointers. Pass the buffer capacity separately when modifying data.
+
+## String literals
+
+```c
+#include <stdio.h>
+
+int main(void) {
+    // Pointer to a string literal
+    const char *str = "Hello World";
+
+    printf("%s\n", str);
+
+    return 0;
+}
+```
+
 Treat literals as read-only. Initialize a character array when you need a modifiable copy.
 
-```text
-Geeks For Geeks
+```c
+const char *str = "Hello World";
 ```
