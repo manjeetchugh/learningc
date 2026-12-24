@@ -9,10 +9,10 @@ Follow the steps in order, from basics to advanced. Each page links to the previ
 <details>
 <summary><b>1. Introduction to C</b></summary>
 
-- [Introduction & History of C](#history-of-c-and-yadayada)
-- [Structure of a C Program](#cutting-the-crap)
-- [Head of C program](#headheader)
-- [The Main Function](#main)
+- [C basics](#c-basics)
+- [Program structure](#example)
+- [Header files](#c-basics)
+- [The main function](#c-basics)
 
 </details>
 
@@ -24,25 +24,25 @@ Follow the steps in order, from basics to advanced. Each page links to the previ
 
 - [Basic Rules and Syntax](Documentation/Basics/syntax.md)
 - [Semicolon Rules](Documentation/Basics/syntax.md#statements-that-require-a-semicolon)
-- [Keywords](Documentation/Basics/syntax.md#c-programming-keywords)
+- [Keywords](Documentation/Basics/syntax.md)
 
 </details>
 <details>
 <summary><b>2.2 Data Types</b></summary>
 
 - [Data Types](Documentation/Basics/data_types.md)
-- [Primitive Types](Documentation/Basics/data_types.md#1-primitive-data-types)
-- [Derived Types](Documentation/Basics/data_types.md#2-derived-data-types)
-- [User-Defined Types](Documentation/Basics/data_types.md#3-user-defined-data-types)
-- [Type Modifiers](Documentation/Basics/data_types.md#type-modifiers)
-- [Type Conversion](Documentation/Basics/data_types.md#type-conversion-in-c)
+- [Primitive Types](Documentation/Basics/data_types.md)
+- [Derived Types](Documentation/Basics/data_types.md)
+- [User-Defined Types](Documentation/Basics/data_types.md)
+- [Type Modifiers](Documentation/Basics/data_types.md)
+- [Type Conversion](Documentation/Basics/data_types.md)
 
 </details>
 <details>
 <summary><b>2.3 Variables and Constants</b></summary>
 
 - [Variables](Documentation/Variables/variables.md)
-- [Scope of Variables](Documentation/Variables/variables.md#scope-of-variables-in-c)
+- [Scope of Variables](Documentation/Variables/variables.md)
 - [Constants](Documentation/Variables/constants.md)
 
 </details>
@@ -96,9 +96,9 @@ Follow the steps in order, from basics to advanced. Each page links to the previ
 <summary><b>4. Functions</b></summary>
 
 - [Functions in C](Documentation/Functions/functions.md)
-- [Declaration, Definition and Calling](Documentation/Functions/functions.md#function-declaration-definition-and-calling)
-- [Types of Functions](Documentation/Functions/functions.md#types-of-functions)
-- [Arguments and Return Values](Documentation/Functions/functions.md#four-types-of-user-defined-functions)
+- [Declaration, Definition and Calling](Documentation/Functions/functions.md)
+- [Types of Functions](Documentation/Functions/functions.md)
+- [Arguments and Return Values](Documentation/Functions/functions.md)
 - [Parameter Passing](Documentation/Functions/parameters.md)
 - [Recursion](Documentation/Functions/recursion.md)
 - [Inline Functions](Documentation/Functions/inline_functions.md)
