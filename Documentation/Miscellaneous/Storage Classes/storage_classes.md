@@ -91,6 +91,6 @@ gcc main.c printVar.c -o main
 
 ---
 
-**Step 35 of 46** · ⬅️ [Macros](../Preprocessor/macros.md) · 🏠 [All topics](../../../README.md) · [Next: Linkage](../Linkage/internal_and_external_linkage.md) ➡️
+**Step 35 of 45** · ⬅️ [Macros](../Preprocessor/macros.md) · 🏠 [All topics](../../../README.md) · 🗒️ [Cheatsheet](../../cheatsheet.md) · [Next: Linkage](../Linkage/internal_and_external_linkage.md) ➡️
 
 <!-- nav:end -->

@@ -184,6 +184,6 @@ Both block functions return the number of complete elements. Raw structures may 
 
 ---
 
-**Step 27 of 46** · ⬅️ [Dynamic allocation](../Memory%20Management/dynamic_memory_allocation.md) · 🏠 [All topics](../../../README.md) · [Next: Reading files](reading_content_of_file.md) ➡️
+**Step 27 of 45** · ⬅️ [Dynamic allocation](../Memory%20Management/dynamic_memory_allocation.md) · 🏠 [All topics](../../../README.md) · 🗒️ [Cheatsheet](../../cheatsheet.md) · [Next: Reading files](reading_content_of_file.md) ➡️
 
 <!-- nav:end -->

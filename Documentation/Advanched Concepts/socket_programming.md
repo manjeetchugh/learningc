@@ -185,6 +185,6 @@ Client: Hello from server
 
 ---
 
-**Step 45 of 46** · ⬅️ [POSIX file I/O](input_output_system_calls.md) · 🏠 [All topics](../../README.md) · [Next: C cheatsheet](../cheatsheet.md) ➡️
+**Step 45 of 45** · ⬅️ [POSIX file I/O](input_output_system_calls.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md)
 
 <!-- nav:end -->

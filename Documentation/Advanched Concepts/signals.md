@@ -128,6 +128,6 @@ int main(void) {
 
 ---
 
-**Step 43 of 46** · ⬅️ [Multithreading](multithreading.md) · 🏠 [All topics](../../README.md) · [Next: POSIX file I/O](input_output_system_calls.md) ➡️
+**Step 43 of 45** · ⬅️ [Multithreading](multithreading.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: POSIX file I/O](input_output_system_calls.md) ➡️
 
 <!-- nav:end -->

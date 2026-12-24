@@ -142,6 +142,6 @@ A pointer to a pointer lets a function update the caller's pointer. Check validi
 
 ---
 
-**Step 20 of 46** · ⬅️ [Pointer arithmetic](pointer_arithmetic.md) · 🏠 [All topics](../../README.md) · [Next: Function pointers](function_pointer.md) ➡️
+**Step 20 of 45** · ⬅️ [Pointer arithmetic](pointer_arithmetic.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Function pointers](function_pointer.md) ➡️
 
 <!-- nav:end -->

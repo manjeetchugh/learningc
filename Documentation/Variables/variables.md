@@ -89,6 +89,6 @@ In `printf`, use `%d` for `int`, `%c` for `char` and `%f` for floating arguments
 
 ---
 
-**Step 4 of 46** · ⬅️ [Data types](../Basics/data_types.md) · 🏠 [All topics](../../README.md) · [Next: Constants](constants.md) ➡️
+**Step 4 of 45** · ⬅️ [Data types](../Basics/data_types.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Constants](constants.md) ➡️
 
 <!-- nav:end -->

@@ -200,6 +200,6 @@ int main(void) {
 
 ---
 
-**Step 26 of 46** · ⬅️ [Memory layout](memory_layout.md) · 🏠 [All topics](../../../README.md) · [Next: File handling](../File%20Handling/file_handling.md) ➡️
+**Step 26 of 45** · ⬅️ [Memory layout](memory_layout.md) · 🏠 [All topics](../../../README.md) · 🗒️ [Cheatsheet](../../cheatsheet.md) · [Next: File handling](../File%20Handling/file_handling.md) ➡️
 
 <!-- nav:end -->

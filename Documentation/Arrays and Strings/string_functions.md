@@ -240,6 +240,6 @@ int main(void) {
 
 ---
 
-**Step 17 of 46** · ⬅️ [Strings](strings.md) · 🏠 [All topics](../../README.md) · [Next: Pointers](../Pointers/pointers.md) ➡️
+**Step 17 of 45** · ⬅️ [Strings](strings.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Pointers](../Pointers/pointers.md) ➡️
 
 <!-- nav:end -->

@@ -130,6 +130,6 @@ int main(void) {
 
 ---
 
-**Step 32 of 46** · ⬅️ [Header files](header_files.md) · 🏠 [All topics](../../../README.md) · [Next: Preprocessor](../Preprocessor/c_preprocessors.md) ➡️
+**Step 32 of 45** · ⬅️ [Header files](header_files.md) · 🏠 [All topics](../../../README.md) · 🗒️ [Cheatsheet](../../cheatsheet.md) · [Next: Preprocessor](../Preprocessor/c_preprocessors.md) ➡️
 
 <!-- nav:end -->

@@ -151,6 +151,6 @@ int main(void) {
 
 ---
 
-**Step 29 of 46** · ⬅️ [Reading files](reading_content_of_file.md) · 🏠 [All topics](../../../README.md) · [Next: EOF and file deletion](eof_and_file_deletion.md) ➡️
+**Step 29 of 45** · ⬅️ [Reading files](reading_content_of_file.md) · 🏠 [All topics](../../../README.md) · 🗒️ [Cheatsheet](../../cheatsheet.md) · [Next: EOF and file deletion](eof_and_file_deletion.md) ➡️
 
 <!-- nav:end -->

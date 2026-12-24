@@ -38,6 +38,6 @@ Each association must have a distinct compatible type. Keep selections simple fo
 
 ---
 
-**Step 41 of 46** · ⬅️ [Variadic functions](variadic_functions.md) · 🏠 [All topics](../../README.md) · [Next: Multithreading](multithreading.md) ➡️
+**Step 41 of 45** · ⬅️ [Variadic functions](variadic_functions.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Multithreading](multithreading.md) ➡️
 
 <!-- nav:end -->

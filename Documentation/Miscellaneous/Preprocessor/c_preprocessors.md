@@ -132,6 +132,6 @@ Predefined macros include `__FILE__`, `__LINE__`, `__DATE__` and `__TIME__`.
 
 ---
 
-**Step 33 of 46** · ⬅️ [Time library](../Header%20Files/time_h.md) · 🏠 [All topics](../../../README.md) · [Next: Macros](macros.md) ➡️
+**Step 33 of 45** · ⬅️ [Time library](../Header%20Files/time_h.md) · 🏠 [All topics](../../../README.md) · 🗒️ [Cheatsheet](../../cheatsheet.md) · [Next: Macros](macros.md) ➡️
 
 <!-- nav:end -->

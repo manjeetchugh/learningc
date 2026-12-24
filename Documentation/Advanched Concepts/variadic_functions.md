@@ -80,6 +80,6 @@ int main(void) {
 
 ---
 
-**Step 40 of 46** · ⬅️ [Division by zero](../Miscellaneous/Error%20Handling/divide_by_zero.md) · 🏠 [All topics](../../README.md) · [Next: Generic selection](generic_keyword.md) ➡️
+**Step 40 of 45** · ⬅️ [Division by zero](../Miscellaneous/Error%20Handling/divide_by_zero.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Generic selection](generic_keyword.md) ➡️
 
 <!-- nav:end -->

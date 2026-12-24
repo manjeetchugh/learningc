@@ -111,6 +111,6 @@ Output depends on scheduling. Joining retrieves `PTHREAD_CANCELED` when cancella
 
 ---
 
-**Step 42 of 46** · ⬅️ [Generic selection](generic_keyword.md) · 🏠 [All topics](../../README.md) · [Next: Signals](signals.md) ➡️
+**Step 42 of 45** · ⬅️ [Generic selection](generic_keyword.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Signals](signals.md) ➡️
 
 <!-- nav:end -->

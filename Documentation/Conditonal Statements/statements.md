@@ -218,6 +218,6 @@ The conditional operator is a shorthand alternative to a simple `if-else` statem
 
 ---
 
-**Step 7 of 46** · ⬅️ [Operators](../Basics/operators.md) · 🏠 [All topics](../../README.md) · [Next: Loops](loops.md) ➡️
+**Step 7 of 45** · ⬅️ [Operators](../Basics/operators.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Loops](loops.md) ➡️
 
 <!-- nav:end -->

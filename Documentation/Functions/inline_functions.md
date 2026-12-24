@@ -43,6 +43,6 @@
 
 ---
 
-**Step 12 of 46** · ⬅️ [Recursion](recursion.md) · 🏠 [All topics](../../README.md) · [Next: Nested functions (GCC)](nested_functions.md) ➡️
+**Step 12 of 45** · ⬅️ [Recursion](recursion.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Nested functions (GCC)](nested_functions.md) ➡️
 
 <!-- nav:end -->

@@ -98,6 +98,6 @@ This formula requires an array in scope. It does not work on a pointer parameter
 
 ---
 
-**Step 14 of 46** · ⬅️ [Nested functions (GCC)](../Functions/nested_functions.md) · 🏠 [All topics](../../README.md) · [Next: Multidimensional arrays](multidimensional_arrays.md) ➡️
+**Step 14 of 45** · ⬅️ [Nested functions (GCC)](../Functions/nested_functions.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Multidimensional arrays](multidimensional_arrays.md) ➡️
 
 <!-- nav:end -->

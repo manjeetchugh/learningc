@@ -228,6 +228,6 @@ int main(void) {
 
 ---
 
-**Step 44 of 46** · ⬅️ [Signals](signals.md) · 🏠 [All topics](../../README.md) · [Next: Socket programming](socket_programming.md) ➡️
+**Step 44 of 45** · ⬅️ [Signals](signals.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Socket programming](socket_programming.md) ➡️
 
 <!-- nav:end -->

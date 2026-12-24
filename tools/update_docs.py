@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Rebuild doc navigation and check local links.
+"""Rebuild documentation navigation and check local links.
 
-Add new topics to PATH and README.md, then run:
+Add new steps to PATH and README.md, then run:
     python3 tools/update_docs.py
 Use --check to skip navigation updates.
 """
+import os
 import re
 import sys
 from pathlib import Path
@@ -12,6 +13,8 @@ from urllib.parse import quote, unquote
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "Documentation"
+CHEATSHEET = DOCS / "cheatsheet.md"
+START, END = "<!-- nav:start -->", "<!-- nav:end -->"
 
 # (Path relative to Documentation, title), in learning order.
 PATH = [
@@ -60,29 +63,36 @@ PATH = [
     ("Advanched Concepts/signals.md", "Signals"),
     ("Advanched Concepts/input_output_system_calls.md", "POSIX file I/O"),
     ("Advanched Concepts/socket_programming.md", "Socket programming"),
-    ("cheatsheet.md", "C cheatsheet"),
 ]
-START, END = "<!-- nav:start -->", "<!-- nav:end -->"
 
 
 def rel(src, dst):
-    import os
     return quote(os.path.relpath(dst, src.parent).replace(os.sep, "/"))
+
+
+def write_nav(page, links, step=None):
+    text = page.read_text(encoding="utf-8")
+    text = re.sub(rf"\n*{START}.*?{END}\n*", "\n", text, flags=re.S).rstrip()
+    label = f"**Step {step} of {len(PATH)}** · " if step else ""
+    nav = f"{START}\n\n---\n\n{label}{' · '.join(links)}\n\n{END}"
+    page.write_text(f"{text}\n\n{nav}\n", encoding="utf-8")
 
 
 def with_nav(i):
     page = DOCS / PATH[i][0]
-    text = page.read_text(encoding="utf-8")
-    text = re.sub(rf"\n*{START}.*?{END}\n*", "\n", text, flags=re.S).rstrip()
     links = []
     if i > 0:
         links.append(f"⬅️ [{PATH[i-1][1]}]({rel(page, DOCS / PATH[i-1][0])})")
     links.append(f"🏠 [All topics]({rel(page, ROOT / 'README.md')})")
+    links.append(f"🗒️ [Cheatsheet]({rel(page, CHEATSHEET)})")
     if i < len(PATH) - 1:
         links.append(f"[Next: {PATH[i+1][1]}]({rel(page, DOCS / PATH[i+1][0])}) ➡️")
-    step = f"**Step {i+1} of {len(PATH)}**"
-    nav = f"{START}\n\n---\n\n{step} · {' · '.join(links)}\n\n{END}"
-    page.write_text(f"{text}\n\n{nav}\n", encoding="utf-8")
+    write_nav(page, links, i + 1)
+
+
+def cheatsheet_nav():
+    links = [f"🏠 [All topics]({rel(CHEATSHEET, ROOT / 'README.md')})", "🗒️ **Cheatsheet**"]
+    write_nav(CHEATSHEET, links)
 
 
 def anchors(md):
@@ -121,11 +131,14 @@ def check():
     return bad
 
 
+
+
 if __name__ == "__main__":
-    missing = {p.relative_to(DOCS).as_posix() for p in DOCS.rglob("*.md")} - {p for p, _ in PATH}
+    missing = {p.relative_to(DOCS).as_posix() for p in DOCS.rglob("*.md")} - {p for p, _ in PATH} - {"cheatsheet.md"}
     if missing:
         print("Not in PATH yet:", ", ".join(sorted(missing)))
     if "--check" not in sys.argv:
         for i in range(len(PATH)):
             with_nav(i)
+        cheatsheet_nav()
     sys.exit(1 if check() else 0)

@@ -77,6 +77,6 @@ The enum's compatible integer type and size depend on the implementation.
 
 ---
 
-**Step 24 of 46** · ⬅️ [Unions](unions.md) · 🏠 [All topics](../../README.md) · [Next: Memory layout](../Miscellaneous/Memory%20Management/memory_layout.md) ➡️
+**Step 24 of 45** · ⬅️ [Unions](unions.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Memory layout](../Miscellaneous/Memory%20Management/memory_layout.md) ➡️
 
 <!-- nav:end -->

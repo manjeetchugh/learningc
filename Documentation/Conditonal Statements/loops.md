@@ -240,6 +240,6 @@ Both examples print `Hello` five times, but the loop-based approach is easier to
 
 ---
 
-**Step 8 of 46** · ⬅️ [Conditionals](statements.md) · 🏠 [All topics](../../README.md) · [Next: Functions](../Functions/functions.md) ➡️
+**Step 8 of 45** · ⬅️ [Conditionals](statements.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Functions](../Functions/functions.md) ➡️
 
 <!-- nav:end -->

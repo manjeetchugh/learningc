@@ -175,6 +175,6 @@ int main(void) {
 
 ---
 
-**Step 28 of 46** · ⬅️ [File handling](file_handling.md) · 🏠 [All topics](../../../README.md) · [Next: Binary records](read_write_structures_file.md) ➡️
+**Step 28 of 45** · ⬅️ [File handling](file_handling.md) · 🏠 [All topics](../../../README.md) · 🗒️ [Cheatsheet](../../cheatsheet.md) · [Next: Binary records](read_write_structures_file.md) ➡️
 
 <!-- nav:end -->

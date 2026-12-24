@@ -115,6 +115,6 @@ Each index selects a layer, row or column respectively.
 
 ---
 
-**Step 15 of 46** · ⬅️ [Arrays](arrays.md) · 🏠 [All topics](../../README.md) · [Next: Strings](strings.md) ➡️
+**Step 15 of 45** · ⬅️ [Arrays](arrays.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Strings](strings.md) ➡️
 
 <!-- nav:end -->

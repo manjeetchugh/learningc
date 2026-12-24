@@ -77,6 +77,6 @@ Prefer direct returns for simple failures. `setjmp()` and `longjmp()` transfer c
 
 ---
 
-**Step 38 of 46** · ⬅️ [Error handling](error_handling.md) · 🏠 [All topics](../../../README.md) · [Next: Division by zero](divide_by_zero.md) ➡️
+**Step 38 of 45** · ⬅️ [Error handling](error_handling.md) · 🏠 [All topics](../../../README.md) · 🗒️ [Cheatsheet](../../cheatsheet.md) · [Next: Division by zero](divide_by_zero.md) ➡️
 
 <!-- nav:end -->

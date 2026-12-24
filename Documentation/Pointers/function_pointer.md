@@ -158,6 +158,6 @@ Arrays of function pointers support indexed selection. Check division by zero; u
 
 ---
 
-**Step 21 of 46** · ⬅️ [Double pointers](double_pointer.md) · 🏠 [All topics](../../README.md) · [Next: Structures](../Structures/structures.md) ➡️
+**Step 21 of 45** · ⬅️ [Double pointers](double_pointer.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Structures](../Structures/structures.md) ➡️
 
 <!-- nav:end -->

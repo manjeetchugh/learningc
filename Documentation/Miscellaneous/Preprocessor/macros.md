@@ -76,6 +76,6 @@ int main(void) {
 
 ---
 
-**Step 34 of 46** · ⬅️ [Preprocessor](c_preprocessors.md) · 🏠 [All topics](../../../README.md) · [Next: Storage classes](../Storage%20Classes/storage_classes.md) ➡️
+**Step 34 of 45** · ⬅️ [Preprocessor](c_preprocessors.md) · 🏠 [All topics](../../../README.md) · 🗒️ [Cheatsheet](../../cheatsheet.md) · [Next: Storage classes](../Storage%20Classes/storage_classes.md) ➡️
 
 <!-- nav:end -->

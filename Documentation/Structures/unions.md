@@ -121,6 +121,6 @@ C11 anonymous union members are accessible through the containing object. A name
 
 ---
 
-**Step 23 of 46** · ⬅️ [Structures](structures.md) · 🏠 [All topics](../../README.md) · [Next: Enums](enums.md) ➡️
+**Step 23 of 45** · ⬅️ [Structures](structures.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Enums](enums.md) ➡️
 
 <!-- nav:end -->

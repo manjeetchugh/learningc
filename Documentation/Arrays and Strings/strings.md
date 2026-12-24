@@ -159,6 +159,6 @@ const char *str = "Hello World";
 
 ---
 
-**Step 16 of 46** · ⬅️ [Multidimensional arrays](multidimensional_arrays.md) · 🏠 [All topics](../../README.md) · [Next: String functions](string_functions.md) ➡️
+**Step 16 of 45** · ⬅️ [Multidimensional arrays](multidimensional_arrays.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: String functions](string_functions.md) ➡️
 
 <!-- nav:end -->

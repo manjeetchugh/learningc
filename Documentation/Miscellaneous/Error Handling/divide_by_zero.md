@@ -66,6 +66,6 @@ Where supported, `<fenv.h>` provides `feclearexcept()` and `fetestexcept()` for 
 
 ---
 
-**Step 39 of 46** · ⬅️ [Cleanup with goto](goto_exception_handling.md) · 🏠 [All topics](../../../README.md) · [Next: Variadic functions](../../Advanched%20Concepts/variadic_functions.md) ➡️
+**Step 39 of 45** · ⬅️ [Cleanup with goto](goto_exception_handling.md) · 🏠 [All topics](../../../README.md) · 🗒️ [Cheatsheet](../../cheatsheet.md) · [Next: Variadic functions](../../Advanched%20Concepts/variadic_functions.md) ➡️
 
 <!-- nav:end -->

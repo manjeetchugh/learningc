@@ -54,6 +54,6 @@ Tree traversal, divide-and-conquer algorithms and naturally recursive data struc
 
 ---
 
-**Step 11 of 46** · ⬅️ [Parameter passing](parameters.md) · 🏠 [All topics](../../README.md) · [Next: Inline functions](inline_functions.md) ➡️
+**Step 11 of 45** · ⬅️ [Parameter passing](parameters.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Inline functions](inline_functions.md) ➡️
 
 <!-- nav:end -->

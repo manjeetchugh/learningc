@@ -92,6 +92,6 @@ Print object addresses with `%p` and a `void *` conversion. Addresses vary acros
 
 ---
 
-**Step 19 of 46** · ⬅️ [Pointers](pointers.md) · 🏠 [All topics](../../README.md) · [Next: Double pointers](double_pointer.md) ➡️
+**Step 19 of 45** · ⬅️ [Pointers](pointers.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Double pointers](double_pointer.md) ➡️
 
 <!-- nav:end -->

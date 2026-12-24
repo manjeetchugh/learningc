@@ -181,6 +181,6 @@ struct Status {
 
 ---
 
-**Step 22 of 46** · ⬅️ [Function pointers](../Pointers/function_pointer.md) · 🏠 [All topics](../../README.md) · [Next: Unions](unions.md) ➡️
+**Step 22 of 45** · ⬅️ [Function pointers](../Pointers/function_pointer.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Unions](unions.md) ➡️
 
 <!-- nav:end -->

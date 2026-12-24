@@ -86,6 +86,6 @@ return 0;
 
 ---
 
-**Step 2 of 46** · ⬅️ [Introduction to C](../Introduction/README.md) · 🏠 [All topics](../../README.md) · [Next: Data types](data_types.md) ➡️
+**Step 2 of 45** · ⬅️ [Introduction to C](../Introduction/README.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Data types](data_types.md) ➡️
 
 <!-- nav:end -->

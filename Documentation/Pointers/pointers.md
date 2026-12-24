@@ -155,6 +155,6 @@ int main(void) {
 
 ---
 
-**Step 18 of 46** · ⬅️ [String functions](../Arrays%20and%20Strings/string_functions.md) · 🏠 [All topics](../../README.md) · [Next: Pointer arithmetic](pointer_arithmetic.md) ➡️
+**Step 18 of 45** · ⬅️ [String functions](../Arrays%20and%20Strings/string_functions.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Pointer arithmetic](pointer_arithmetic.md) ➡️
 
 <!-- nav:end -->

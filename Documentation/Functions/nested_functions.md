@@ -78,6 +78,6 @@ Define a file-scope helper and pass context explicitly.
 
 ---
 
-**Step 13 of 46** · ⬅️ [Inline functions](inline_functions.md) · 🏠 [All topics](../../README.md) · [Next: Arrays](../Arrays%20and%20Strings/arrays.md) ➡️
+**Step 13 of 45** · ⬅️ [Inline functions](inline_functions.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Arrays](../Arrays%20and%20Strings/arrays.md) ➡️
 
 <!-- nav:end -->

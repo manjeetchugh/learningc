@@ -130,6 +130,6 @@ Happy Coding! 🍻
 
 ---
 
-**Step 1 of 46** · 🏠 [All topics](../../README.md) · [Next: Basic rules and syntax](../Basics/syntax.md) ➡️
+**Step 1 of 45** · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Basic rules and syntax](../Basics/syntax.md) ➡️
 
 <!-- nav:end -->

@@ -198,6 +198,6 @@ int main(void) {
 
 ---
 
-**Step 37 of 46** · ⬅️ [Linkage](../Linkage/internal_and_external_linkage.md) · 🏠 [All topics](../../../README.md) · [Next: Cleanup with goto](goto_exception_handling.md) ➡️
+**Step 37 of 45** · ⬅️ [Linkage](../Linkage/internal_and_external_linkage.md) · 🏠 [All topics](../../../README.md) · 🗒️ [Cheatsheet](../../cheatsheet.md) · [Next: Cleanup with goto](goto_exception_handling.md) ➡️
 
 <!-- nav:end -->

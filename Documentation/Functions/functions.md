@@ -129,6 +129,6 @@ Automatic local variables and parameters cease to exist when the function return
 
 ---
 
-**Step 9 of 46** · ⬅️ [Loops](../Conditonal%20Statements/loops.md) · 🏠 [All topics](../../README.md) · [Next: Parameter passing](parameters.md) ➡️
+**Step 9 of 45** · ⬅️ [Loops](../Conditonal%20Statements/loops.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Parameter passing](parameters.md) ➡️
 
 <!-- nav:end -->

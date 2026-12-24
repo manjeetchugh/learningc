@@ -191,6 +191,6 @@ int main() {
 
 ---
 
-**Step 3 of 46** · ⬅️ [Basic rules and syntax](syntax.md) · 🏠 [All topics](../../README.md) · [Next: Variables](../Variables/variables.md) ➡️
+**Step 3 of 45** · ⬅️ [Basic rules and syntax](syntax.md) · 🏠 [All topics](../../README.md) · 🗒️ [Cheatsheet](../cheatsheet.md) · [Next: Variables](../Variables/variables.md) ➡️
 
 <!-- nav:end -->
