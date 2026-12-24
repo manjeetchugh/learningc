@@ -175,7 +175,7 @@ int main(void) {
 <details>
  <summary>[OPTIONAL] Constants</summary>
     
- [Constants](Documentation/Variables/constants.md)
+ [Constants](/c/Documentation/Variables/constants.md) 
     </details>
 
 ## Now that you have learn about variables, check out [Functions in C](/c/Documentation/Functions/functions.md)
