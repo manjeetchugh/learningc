@@ -3,8 +3,8 @@
 A pointer is a variable that stores the memory address of another variable. Instead of holding a direct value, it holds the address where the value is stored in memory. It is the backbone of low-level memory manipulation in C.
 
 A pointer is declared using its data type followed by an asterisk (*) and the pointer name, indicating the type of data it can store the address of.
-A pointer variable stores the memory address of another variable, while the dereference operator (*) is used to access the value stored at that address.
-The * symbol has two purposes in C: it is used to declare a pointer and to dereference a pointer to access the value it points to.
+A pointer variable stores the memory address of another variable, while the dereference operator (*) can access the value stored at that address.
+The * symbol has two purposes in C: it can declare a pointer and to dereference a pointer to access the value it points to.
 
 ```c
 #include <stdio.h>
@@ -54,7 +54,7 @@ pointer_name = &variable;
 
 ## Dereference a Pointer
 
-We have to first dereference the pointer to access the value present at the memory address. This is done with the help of dereferencing operator(*) (same operator used in declaration).
+We have to first dereference the pointer to access the value present at the memory address. This is done with dereferencing operator(*) (same operator used in declaration).
 
 ```c
 #include <stdio.h>
@@ -78,7 +78,7 @@ int main(void) {
 10
 ```
 
-Note: %p is used to print pointer addresses, while %d is used to print int values. Using %d with a pointer results in undefined behavior.
+Note: %p can print pointer addresses, while %d can print int values. Using %d with a pointer results in undefined behavior.
 
 > [!WARNING]
 > Use `%p` with a pointer converted to `void *` to print an object address. Use `%d` for an `int` value.
@@ -336,7 +336,7 @@ Following are the major advantages of pointers in C:
 - Pointers are used for dynamic memory allocation and deallocation.
 - Arrays and structures can be accessed efficiently with pointers.
 - Pointers are useful for accessing memory locations.
-- Pointers are used to form complex data structures such as linked lists, graphs, trees, etc.
+- Pointers can form complex data structures such as linked lists, graphs, trees, etc.
 
 ## Issues with Pointers
 
