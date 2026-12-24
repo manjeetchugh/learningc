@@ -4,6 +4,10 @@ Concise C notes and practice programs, organized from basics to advanced topics.
 
 ## Table of contents
 
+### Introduction
+
+- [Introduction to C](Documentation/Introduction/README.md)
+
 ### Basics
 
 - [Basic rules and syntax](Documentation/Basics/syntax.md)
