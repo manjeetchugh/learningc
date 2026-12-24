@@ -26,11 +26,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-3
-```
+Output: `3`
 
 ## `strcpy()`
 
@@ -54,11 +50,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-Hello
-```
+Output: `Hello`
 
 ## `strncpy()`
 
@@ -83,11 +75,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-Hell
-```
+Output: `Hell`
 
 > [!WARNING]
 > `strncpy()` may leave the destination unterminated when the source is at least `n` characters long. The example explicitly adds a terminator.
@@ -114,11 +102,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-Hello, Geeks!
-```
+Output: `Hello, Geeks!`
 
 ## `strncat()`
 
@@ -142,11 +126,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-Hello, Geek
-```
+Output: `Hello, Geek`
 
 ## `strcmp()`
 
@@ -178,11 +158,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-s1 is lexicographically smaller than s2
-```
+Output: `s1 is lexicographically smaller than s2`
 
 ## `strncmp()`
 
@@ -214,11 +190,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-s1 and s2 are same
-```
+Output: `s1 and s2 are same`
 
 ## `strchr()`
 
@@ -244,11 +216,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-Character found at: 4 index
-```
+Output: `Character found at: 4 index`
 
 ## `strrchr()`
 
@@ -275,11 +243,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-Character found at: 8 index
-```
+Output: `Character found at: 8 index`
 
 ## `strstr()`
 
@@ -306,11 +270,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-Found
-```
+Output: `Found`
 
 ## `sprintf()`
 
@@ -333,11 +293,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-The value is 10
-```
+Output: `The value is 10`
 
 > [!WARNING]
 > `sprintf()` does not limit output size. Consider `snprintf()` with the buffer size.
@@ -392,3 +348,4 @@ C!
 | `strstr()` | Find the first occurrence of a substring. | `strstr(s, sub)` |
 | `sprintf()` | Format data into a string buffer. | `sprintf(s, format, ...)` |
 | `strtok()` | Split a string into tokens using delimiters. | `strtok(s, delim)` |
+
