@@ -1,6 +1,6 @@
 # Arrays in C
 
-*Last updated 7 Oct 2026*
+
 
 An array is a fixed-size collection of elements of the same data type stored in contiguous memory locations. Each element is accessed using an index, allowing efficient direct access.
 
