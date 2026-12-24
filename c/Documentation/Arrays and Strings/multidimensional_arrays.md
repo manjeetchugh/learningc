@@ -40,7 +40,7 @@ int main(void) {
 
 **Explanation**
 
-In this example, `arr` is a 2D integer array with 2 rows and 2 columns. Nested loops access and print each element row by row.
+`arr` is a 2D integer array with 2 rows and 2 columns. Nested loops access and print each element row by row.
 
 ## Syntax
 
