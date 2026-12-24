@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Rebuilds the Previous/Next navigation on every doc and checks local links.
+"""Rebuild doc navigation and check local links.
 
-To add a topic: create the .md file, add one line to PATH in learning order,
-then run `python3 tools/update_docs.py` from the repository root.
-Also add it to the Table of Contents in c/README.md.
+Add new topics to PATH and c/README.md, then run:
+    python3 tools/update_docs.py
+Use --check to skip navigation updates.
 """
 import re
 import sys
@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent / "c"
 DOCS = ROOT / "Documentation"
 COND = "Conditonal Statements"
 
-# Learning order: basics first. (file inside c/Documentation, title)
+# (Path relative to c/Documentation, title), in learning order.
 PATH = [
     ("Basics/syntax.md", "Basic Rules & Syntax"),
     ("Basics/data_types.md", "Data Types"),
