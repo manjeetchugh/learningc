@@ -1,10 +1,10 @@
 # Error Handling in C
 
-C handles errors through return values, status codes, and facilities such as `errno`. The language has no built-in try/catch exception mechanism.
+Check return values and status codes. C has no built-in try/catch.
 
 ## errno
 
-`errno` is a macro declared in `<errno.h>` that can hold an error code set by a library function. Check the function's return value first, then examine `errno` when its documentation indicates it is meaningful.
+`<errno.h>` defines `errno`. Inspect it only when the function's documented result indicates an error. Codes and messages vary by system.
 
 ```c
 #include <errno.h>
@@ -24,19 +24,7 @@ int main(void) {
 }
 ```
 
-**Example output**
-
-```text
-Error code: 2
-Error: No such file or directory
-```
-
-> [!NOTE]
-> Error numbers and messages vary by implementation. Use symbolic names such as `ENOENT`, `EACCES`, `EINTR`, `EIO`, and `ENOMEM` where available.
-
-## Handling Errors with if-else
-
-Check return values before continuing with an operation.
+## Check conditions
 
 ```c
 #include <stdio.h>
@@ -54,23 +42,15 @@ int main(void) {
 }
 ```
 
-**Syntax**
+## Report errors
 
-```c
-if (condition) {
-    /* Error handling */
-} else {
-    /* Normal execution */
-}
-```
-
-## perror()
-
-`perror()` prints a supplied message and the description of the current `errno` value to standard error.
-
-```c
-void perror(const char *message);
-```
+| Function | Purpose |
+| --- | --- |
+| `perror()` | Print a message and the current `errno` description to stderr |
+| `strerror()` | Return a description of an error code |
+| `ferror()` | Test the stream error indicator |
+| `feof()` | Test the end-of-file indicator after a read |
+| `clearerr()` | Clear stream error and EOF indicators |
 
 ```c
 #include <stdio.h>
@@ -85,10 +65,6 @@ int main(void) {
     return 0;
 }
 ```
-
-## strerror()
-
-`strerror()` returns a pointer to a textual description of an error code.
 
 ```c
 #include <errno.h>
@@ -106,10 +82,6 @@ int main(void) {
     return 0;
 }
 ```
-
-## ferror()
-
-`ferror()` returns a nonzero value if the stream's error indicator is set. Check the I/O function's return value as well.
 
 ```c
 #include <stdio.h>
@@ -132,10 +104,6 @@ int main(void) {
     return 0;
 }
 ```
-
-## feof()
-
-`feof()` checks whether a read has encountered the end of a file. It returns nonzero when the end-of-file indicator is set.
 
 ```c
 #include <stdio.h>
@@ -163,13 +131,6 @@ int main(void) {
 }
 ```
 
-> [!IMPORTANT]
-> Read functions signal EOF first. Check `feof()` and `ferror()` afterward to distinguish end of file from an error.
-
-## clearerr()
-
-`clearerr()` clears the error and end-of-file indicators on a stream. It does not repair the underlying cause or reposition the stream.
-
 ```c
 #include <stdio.h>
 
@@ -194,9 +155,12 @@ int main(void) {
 }
 ```
 
-## Exit Status
+> [!IMPORTANT]
+> Check the read result first, then use `feof()` and `ferror()` to distinguish EOF from failure. `clearerr()` does not fix the cause or reposition the stream.
 
-The `exit()` function terminates the program with a status. `EXIT_SUCCESS` and `EXIT_FAILURE` are defined in `<stdlib.h>`.
+## Exit status
+
+`exit()` terminates the program. Use `EXIT_SUCCESS` or `EXIT_FAILURE` from `<stdlib.h>`.
 
 ```c
 #include <stdio.h>
@@ -214,9 +178,7 @@ int main(void) {
 }
 ```
 
-## Validating Conditions
-
-Check conditions such as zero divisors, invalid input, and array bounds before performing operations.
+## Validate inputs
 
 ```c
 #include <stdio.h>
@@ -230,10 +192,4 @@ int main(void) {
     printf("Result: %d\n", num1 / num2);
     return 0;
 }
-```
-
-**Output**
-
-```text
-Error: Division by zero is not allowed
 ```
