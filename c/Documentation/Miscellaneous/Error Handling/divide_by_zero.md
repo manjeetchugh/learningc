@@ -1,10 +1,8 @@
-# C Program to Handle Divide by Zero
+# Division by Zero in C
 
-C has no built-in try/catch exception mechanism. Programs can handle errors by checking conditions and return values. Signal handling is available for certain exceptional events, including `SIGFPE` on implementations that raise it.
+Check the divisor before dividing. Integer division by zero is undefined behavior.
 
-## Manually Checking Before Division
-
-The most common approach checks the divisor before performing division.
+## Validate the divisor
 
 ```c
 #include <stdio.h>
@@ -23,20 +21,9 @@ int main(void) {
 }
 ```
 
-**Output**
+## Arithmetic signals
 
-```text
-Error: Division by zero
-```
-
-The program checks `b` before evaluating `a / b`.
-
-> [!WARNING]
-> Integer division by zero has undefined behavior in C. Floating-point behavior depends on the implementation and floating-point environment. Do not rely on a signal being raised for division by zero.
-
-## Using Signal Handling
-
-The `signal()` function can register a handler for `SIGFPE`. A platform may raise this signal for certain arithmetic faults. The following example explicitly raises the signal to demonstrate the handler without performing an invalid division.
+Some platforms raise `SIGFPE` for arithmetic faults. This example raises it explicitly.
 
 ```c
 #include <signal.h>
@@ -68,25 +55,9 @@ int main(void) {
 }
 ```
 
-**Example output**
-
-```text
-Arithmetic signal received
-```
-
-The handler records the event using a `volatile sig_atomic_t` flag. The main program reports it after the handler returns from the explicit `raise()` call.
-
 > [!CAUTION]
-> Signal handlers have strict limits on what they may do. Avoid calling `printf()` from an asynchronous signal handler. Returning from a handler for a computational fault may have undefined behavior. Do not assume `longjmp()` provides portable recovery.
+> Signal handlers have restricted operations. Record a `volatile sig_atomic_t` flag and report from normal code. Returning from a computational fault handler may be undefined.
 
-### Floating-Point Exceptions
+## Floating-point exceptions
 
-On implementations that support the floating-point environment, `<fenv.h>` provides `feclearexcept()` and `fetestexcept()` to clear and test floating-point exception flags such as `FE_DIVBYZERO` where supported. These flags do not necessarily generate `SIGFPE`. Compiler support for floating-point environment access also matters.
-
-## Best Practices
-
-- Check whether the divisor is zero before division.
-- Prefer manual validation for expected input errors.
-- Reserve signal handling for cases where the platform and application require it.
-- Display meaningful error messages.
-- Avoid relying on undefined behavior to detect errors.
+Where supported, `<fenv.h>` provides `feclearexcept()` and `fetestexcept()` for flags such as `FE_DIVBYZERO`. Behavior depends on the implementation and environment. Flags need not produce `SIGFPE`.
