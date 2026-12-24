@@ -1,10 +1,15 @@
 # Constants in C
 
-Constants are values that should not change during program execution. In C, they can be defined using `const` or `#define`.
+| Form | Meaning |
+| --- | --- |
+| `const int max = 100;` | Typed, read-only object |
+| `#define MAX 100` | Preprocessor substitution |
 
-## 1. Using `const`
+## const
 
-The `const` keyword makes a variable read-only after initialization.
+```text
+10
+```
 
 ```c
 #include <stdio.h>
@@ -17,21 +22,7 @@ int main() {
 }
 ```
 
-**Output**
-```text
-10
-```
-
-**Syntax**
-```c
-const data_type name = value;
-```
-
-**Note:** A `const` variable must be initialized when declared if you want to assign it a value. Attempting to modify it later causes a compilation error.
-
-## 2. Using `#define`
-
-The `#define` directive creates a symbolic constant that the preprocessor replaces with its value.
+## define
 
 ```c
 #include <stdio.h>
@@ -43,26 +34,11 @@ int main() {
 }
 ```
 
-**Output**
-```text
-3.14
-```
-
-**Syntax**
 ```c
-#define CONSTANT_NAME value
+const data_type name = value;
 ```
 
-## `const` vs `#define`
-
-| `const` | `#define` |
-|---|---|
-| Declares a read-only variable. | Defines a preprocessor macro. |
-| Has a data type. | Does not have a data type of its own. |
-| Follows normal scope rules. | Remains active from its definition until undefined or the end of the preprocessing unit. |
-| Example: `const int MAX = 100;` | Example: `#define MAX 100` |
-
-**Best practice:** Prefer `const` for typed, read-only variables. Use `#define` when a preprocessor macro is appropriate.
+A `const` object follows scope rules. A macro remains defined until `#undef` or the end of the preprocessing unit. A C `const` object is not generally an integer constant expression.
 
 <!-- nav:start -->
 
@@ -71,3 +47,4 @@ int main() {
 **Step 4 of 13** · ⬅️ [Variables](variables.md) · 🏠 [All topics](../../README.md) · [Next: Operators](../Basics/operators.md) ➡️
 
 <!-- nav:end -->
+
