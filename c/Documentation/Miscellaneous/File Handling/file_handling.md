@@ -1,10 +1,23 @@
 # File Handling in C
 
-File handling in C includes creating, opening, reading, writing, and closing files. The standard I/O library provides functions such as `fopen()`, `fwrite()`, `fread()`, `fseek()`, and `fprintf()` for these operations.
+Use `<stdio.h>` streams for text and binary I/O.
 
-## Open a File in C
+## Open
 
-Use `fopen()` with a filename or path and an access mode. Relative paths are resolved from the program's current working directory.
+```c
+FILE *fopen(const char *filename, const char *mode);
+```
+
+`fopen()` returns `NULL` on failure. Relative paths use the working directory.
+
+| Mode | Access |
+| --- | --- |
+| `r`, `rb` | Read existing file |
+| `w`, `wb` | Create or truncate for writing |
+| `a`, `ab` | Append, creating if needed |
+| `r+`, `rb+` | Read and write existing file |
+| `w+`, `wb+` | Read and write, creating or truncating |
+| `a+`, `ab+` | Read and append, creating if needed |
 
 ```c
 #include <stdio.h>
@@ -21,81 +34,14 @@ int main(void) {
 }
 ```
 
-**Example output if the file cannot be opened**
+## Write and read
 
-```text
-The file is not opened.
-```
-
-Opening with `"r"` requires an existing file. Other modes can create a file.
-
-> [!WARNING]
-> Check the return value of `fopen()` for `NULL` before using the stream.
-
-### Syntax of fopen()
-
-```c
-FILE *fopen(const char *filename, const char *mode);
-```
-
-- `filename` is the path to the file.
-- `mode` specifies the requested access.
-- On success, `fopen()` returns a stream pointer. On failure, it returns `NULL`.
-
-## File Opening Modes
-
-| Mode | Description |
+| Function | Use |
 | --- | --- |
-| `r` | Read an existing text file |
-| `rb` | Read an existing binary file |
-| `w` | Write a text file, creating or truncating it |
-| `wb` | Write a binary file, creating or truncating it |
-| `a` | Append to a text file, creating it if needed |
-| `ab` | Append to a binary file, creating it if needed |
-| `r+` | Read and write an existing text file |
-| `rb+` | Read and write an existing binary file |
-| `w+` | Read and write, creating or truncating a text file |
-| `wb+` | Read and write, creating or truncating a binary file |
-| `a+` | Read and append, creating a text file if needed |
-| `ab+` | Read and append, creating a binary file if needed |
-
-The `b` flag selects binary mode. It can appear before or after `+`, as in `"a+b"` and `"ab+"`.
-
-> [!CAUTION]
-> Modes containing `w` truncate an existing file when it is opened successfully.
-
-## Create a File
-
-Modes such as `w`, `w+`, and `a` can create a file when it does not exist.
-
-```c
-#include <stdio.h>
-
-int main(void) {
-    FILE *fptr = fopen("file.txt", "w");
-    if (fptr == NULL) {
-        perror("file.txt");
-        return 1;
-    }
-    if (fclose(fptr) == EOF) {
-        perror("fclose");
-        return 1;
-    }
-    printf("The file is created successfully.\n");
-    return 0;
-}
-```
-
-## Write to a File
-
-Use `fprintf()` or `fputs()` to write text to a stream.
-
-| Function | Description |
-| --- | --- |
-| `fprintf()` | Writes formatted output |
-| `fputs()` | Writes a string without adding a newline |
-| `fputc()` | Writes one character |
-| `fwrite()` | Writes a specified number of elements |
+| `fprintf()`, `fscanf()` | Formatted text |
+| `fputs()`, `fgets()` | Strings and lines |
+| `fputc()`, `fgetc()` | Characters |
+| `fwrite()`, `fread()` | Blocks of elements |
 
 ```c
 #include <stdio.h>
@@ -121,16 +67,6 @@ int main(void) {
     return 0;
 }
 ```
-
-**Output**
-
-```text
-Data successfully written to file.txt
-```
-
-## Reading From a File
-
-Use `fscanf()` for formatted input and `fgets()` for lines of text. Other functions include `fgetc()` for individual characters and `fread()` for blocks of data.
 
 ```c
 #include <stdio.h>
@@ -159,36 +95,13 @@ int main(void) {
 }
 ```
 
-**Example output after running the writing example**
-
-```text
-A Computer Science Tutorial
-```
-
-The stream position advances as data is read. Character-reading functions such as `fgetc()` return `EOF` on end of file or error.
-
-> [!TIP]
-> Check the return value of the read operation and use `ferror()` to distinguish an error from end of file.
-
-## Closing a File
-
-Use `fclose()` to close a stream and release its associated resources. It also flushes buffered output.
-
-```c
-fclose(file_pointer);
-```
-
-Check for `EOF` from `fclose()` when a write may have failed.
-
-## Move the File Position
-
-Use `fseek()` to change a stream's position. The offset is measured from the origin specified by `SEEK_SET`, `SEEK_CUR`, or `SEEK_END`.
+## Position and close
 
 ```c
 fseek(fptr, offset, origin);
 ```
 
-For example, after writing to a binary update stream, seek back to the beginning before reading:
+Origins are `SEEK_SET`, `SEEK_CUR` and `SEEK_END`. Check `fseek()` for failure. Text streams restrict valid offsets. Follow flushing and positioning rules when switching direction on update streams.
 
 ```c
 if (fseek(fptr, 0L, SEEK_SET) != 0) {
@@ -196,27 +109,17 @@ if (fseek(fptr, 0L, SEEK_SET) != 0) {
 }
 ```
 
-`rewind()` returns the position to the beginning and clears the stream's error indicator. Text streams have restrictions on valid offsets.
+```c
+fclose(file_pointer);
+```
 
-> [!IMPORTANT]
-> When switching between reading and writing on an update stream, follow the required flushing or positioning rules. Check the result of `fseek()`.
+`fclose()` flushes buffered output; check for `EOF` on failure.
 
-## Read and Write in a Binary File
-
-Open a binary stream with a mode such as `"rb"`, `"wb"`, or `"ab"`. The `.bin` extension is optional.
-
-### Write to a Binary File
+## Binary blocks
 
 ```c
 fwrite(ptr, size, nmemb, file_pointer);
 ```
-
-- `ptr` points to the block of memory to write.
-- `size` is the size of each element in bytes.
-- `nmemb` is the number of elements.
-- `file_pointer` is the output stream.
-
-The return value is the number of complete elements written.
 
 ```c
 #include <stdio.h>
@@ -244,13 +147,9 @@ int main(void) {
 }
 ```
 
-### Reading from a Binary File
-
 ```c
 fread(ptr, size, nmemb, file_pointer);
 ```
-
-The parameters describe the destination buffer, element size, element count, and input stream. The return value is the number of complete elements read.
 
 ```c
 #include <stdio.h>
@@ -279,30 +178,4 @@ int main(void) {
 }
 ```
 
-**Output after running the binary writing example**
-
-```text
-n1: 1    n2: 5    n3: 6
-```
-
-> [!NOTE]
-> Raw structure representations can differ across systems due to padding, byte order, and type sizes. Use a defined portable format for interchange.
-
-## More Functions for C File Operations
-
-| Function | Description |
-| --- | --- |
-| `fopen()` | Open or create a file |
-| `fclose()` | Close a stream |
-| `fgets()` | Read a line or part of a line |
-| `fprintf()` | Write formatted output |
-| `fscanf()` | Read formatted input |
-| `getc()` | Read a character |
-| `putc()` | Write a character |
-| `fseek()` | Set the stream position |
-| `ftell()` | Report the stream position |
-| `rewind()` | Return to the beginning |
-| `fread()` / `fwrite()` | Read or write blocks of elements |
-
-> [!NOTE]
-> `getw()` and `putw()` exist on some systems as extensions. They are outside standard C. Use `fread()` and `fwrite()` with an explicitly defined format for portable binary I/O.
+Both block functions return the number of complete elements. Raw structures may differ in padding, byte order and type sizes across systems.
