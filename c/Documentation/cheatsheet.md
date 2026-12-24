@@ -41,7 +41,7 @@
 
 | Specifier | Data Type / Purpose | Typical Size (Bytes) | Explanation | Example |
 |---|---|---:|---|---|
-| `%lf` | `double` with `scanf()` | 8 | Reads a double-precision floating-point value. In `printf()`, `%f` is used for `double`. | `scanf("%lf", &d);` |
+| `%lf` | `double` with `scanf()` | 8 | Reads a double-precision floating-point value. In `printf()`, `%f` handles `double`. | `scanf("%lf", &d);` |
 | `%Lf` | `long double` | 8, 12, or 16 | Handles extended-precision floating-point values. | `printf("%Lf", 3.5L);` |
 | `%e` | Floating-point | Depends on type | Displays a number in scientific notation with a lowercase exponent. | `printf("%e", 1200.0);` |
 | `%E` | Floating-point | Depends on type | Scientific notation with an uppercase exponent. | `printf("%E", 1200.0);` |
@@ -76,10 +76,9 @@ These are formatting variations, not separate data types.
 
 </details>
 
-
 ## Escape Sequences in C
 
-Escape sequences are special character combinations that begin with a backslash (`\`). They are used to represent special characters and control how text is displayed.
+Escape sequences are special character combinations that begin with a backslash (`\`). They can represent special characters and control how text is displayed.
 
 | Escape Sequence | Meaning | Example Code | Output / Effect |
 |---|---|---|---|
