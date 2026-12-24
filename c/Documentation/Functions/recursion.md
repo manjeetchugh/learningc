@@ -125,8 +125,6 @@ F(3)'s Stack Frame Removed
 
 > **Tip:** Use recursion for naturally recursive problems, but consider iteration for performance-critical code or deeply nested scenarios.
 
-give
-
 <!-- nav:start -->
 
 ---
