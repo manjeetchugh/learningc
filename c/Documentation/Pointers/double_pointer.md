@@ -1,10 +1,6 @@
-# C - Pointer to Pointer (Double Pointer)
+# Double Pointers in C
 
-A double pointer in C is a pointer that stores the address of another pointer. It is also known as a pointer to a pointer because it points to another pointer.
-
-The first pointer stores the address of a variable, while the double pointer stores the address of that first pointer.
-
-Double pointers are commonly used for dynamic memory allocation, passing pointers to functions, and working with multidimensional data structures.
+A double pointer stores the address of another pointer. Dereference twice to access the original object.
 
 ```c
 #include <stdio.h>
@@ -26,23 +22,7 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-var: 10
-*ptr1: 10
-**ptr2: 10
-```
-
-## Explanation
-
-`ptr1` stores the address of the integer variable `var`, while `ptr2` stores the address of the pointer `ptr1`.
-
-`**ptr2` first accesses `ptr1` and then dereferences it to retrieve the value stored in `var`.
-
-## Size of a Double Pointer
-
-A double pointer stores an address, and on many systems it has the same size as a single object pointer. Pointer sizes depend on the implementation.
+## Pointer size
 
 ```c
 #include <stdio.h>
@@ -62,19 +42,9 @@ int main(void) {
 }
 ```
 
-**Example output**
+Pointer sizes are implementation-dependent.
 
-```text
-8 bytes
-8 bytes
-```
-
-> [!NOTE]
-> The output depends on the compiler and system architecture. C does not guarantee that every pointer type has the same size.
-
-## Create a Dynamic 2D Array
-
-Double pointers are useful for creating a dynamically sized collection of rows, where each row can have a different number of elements.
+## Dynamic rows
 
 ```c
 #include <stdio.h>
@@ -125,23 +95,9 @@ int main(void) {
 }
 ```
 
-**Output**
+Separately allocated rows need not be contiguous. Free each row before the row-pointer array.
 
-```text
-1 2 3
-4 5 6
-```
-
-### Explanation
-
-A 2D array can be visualized as rows and columns. the double pointer points to an array of row pointers, and each row is allocated separately using `malloc()`.
-
-> [!IMPORTANT]
-> Separately allocated rows need not be contiguous in memory. Free each row before freeing the array of row pointers.
-
-## Pass an Array of Strings to a Function
-
-An array of strings can be represented as an array of pointers. Each pointer stores the address of a string.
+## Array of strings
 
 ```c
 #include <stdio.h>
@@ -160,32 +116,9 @@ int main(void) {
 }
 ```
 
-**Output**
+Use `const` to prevent modification of string literals through these pointers.
 
-```text
-Geek
-Geeks
-Geekfor
-```
-
-### Explanation
-
-The array of pointers is passed to the function as a pointer to its first element. The double pointer lets the function access each string. Here, `const` prevents modification of the string literals through these pointers.
-
-## Applications of Double Pointers in C
-
-- Dynamically allocate arrays of row pointers for multidimensional data.
-- Represent multilevel data, such as documents containing paragraphs, sentences, and words.
-- Manipulate pointers to nodes in data structures.
-- Pass a pointer to a function that needs to update the caller's pointer.
-
-## Multilevel Pointers in C
-
-A multilevel pointer points to another pointer. C supports multiple levels of pointers, such as double and triple pointers, depending on the program's requirements.
-
-A triple pointer (`int ***ptr`) can store the address of a double pointer, which in turn points to a single pointer.
-
-Multilevel pointers are commonly used in complex data structures, dynamic memory allocation, and functions that need to modify multiple levels of pointers.
+## Multiple levels
 
 ```c
 #include <stdio.h>
@@ -203,13 +136,4 @@ int main(void) {
 }
 ```
 
-**Output**
-
-```text
-Value of num: 10
-Value using single pointer: 10
-Value using double pointer: 10
-```
-
-> [!CAUTION]
-> Additional pointer levels can make programs harder to understand and more vulnerable to errors. Check pointer validity before dereferencing.
+A pointer to a pointer lets a function update the caller's pointer. Check validity at each level before dereferencing.
