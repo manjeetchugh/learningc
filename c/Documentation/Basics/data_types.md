@@ -5,7 +5,6 @@ A **data type** in C specifies the kind of value a variable can store, its range
 Data types help the compiler determine how to represent and interpret data in memory.
 <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/a0efd1b0-18fc-4d8e-879f-6eb7a975d82a" />
 
-
 ---
 
 ## Classification of Data Types
@@ -509,7 +508,6 @@ Here, `(int)a` converts the `float` value to an integer, truncating the decimal 
 
 **Note:** Type conversion can cause data loss, precision loss, or overflow, depending on the types involved.
 
-
 ---
 
 # Quick Reference Table
@@ -607,9 +605,6 @@ int main(void)
 </details>
     
 </details>
-
-
-
 
 ---
 
