@@ -138,7 +138,7 @@ Grade: A
 | `%c` | Printing a character |
 | `\n` | Moving to a new line |
 
-**Important:** In `printf`, a `float` argument is promoted to `double`, so `%f` is used for both `float` and `double` values. For `scanf`, the corresponding specifiers differ: use `%f` for `float *` and `%lf` for `double *`.
+**Important:** In `printf`, a `float` argument is promoted to `double`, so `%f` handles both `float` and `double` values. For `scanf`, the corresponding specifiers differ: use `%f` for `float *` and `%lf` for `double *`.
 
 ## Scope of Variables in C
 
@@ -169,7 +169,6 @@ int main(void) {
 ```
 
 **Note:** Global variables have file scope, while local variables have block scope. Use `static` with a file-scope variable to restrict its linkage to the current source file.
-
 
 ---
 <details>
