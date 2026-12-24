@@ -247,3 +247,67 @@ Function addresses may also be inspected with a debugger. Object pointer formatt
 
 > [!IMPORTANT]
 > Addresses vary between executions. A single run does not establish a portable ordering of memory regions.
+
+## Memory Leak in C
+
+A memory leak occurs when dynamically allocated memory is no longer needed but is not released. C programs commonly use stack storage for automatic variables and heap storage for dynamic allocations.
+
+In C, memory allocated with `malloc()` or `calloc()` is released with `free()`. In C++, pair `new` with `delete` and `new[]` with `delete[]`.
+
+Memory leaks can degrade performance and may eventually exhaust memory in long-running applications such as servers.
+
+### Example of a Memory Leak
+
+The following example allocates memory using `malloc()` and deliberately omits the call to `free()`.
+
+```c
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(void) {
+    int *ptr = malloc(5 * sizeof *ptr);
+    if (ptr == NULL) {
+        printf("Memory allocation failed.\n");
+        return 1;
+    }
+
+    ptr[0] = 10;
+    ptr[1] = 20;
+    printf("Values: %d %d\n", ptr[0], ptr[1]);
+
+    // free(ptr);  // Omitted to demonstrate a memory leak
+    return 0;
+}
+```
+
+**Output**
+
+```text
+Values: 10 20
+```
+
+The allocation is never released explicitly. Many operating systems reclaim process memory at termination, but repeated leaks in a running program can accumulate.
+
+> [!WARNING]
+> In normal code, call `free(ptr)` when the allocation is no longer needed.
+
+### Common Causes of Memory Leaks
+
+- Forgetting to release allocated memory with `free()` in C or the corresponding `delete` or `delete[]` in C++.
+- Overwriting a pointer or letting it go out of scope before freeing the allocation it references, when no other pointer can access it.
+- Repeatedly losing allocations in long-running applications, increasing memory usage over time.
+
+### Best Practices to Avoid Memory Leaks
+
+- Release dynamically allocated memory when it is no longer required.
+- Avoid overwriting the last pointer to an allocation before freeing it. Ensure each allocation has a corresponding release when its lifetime ends.
+- In C++, prefer appropriate smart pointers such as `std::unique_ptr` and `std::shared_ptr` for automatic ownership management. Tools such as Valgrind can help detect leaks.
+
+### Consequences of Memory Leaks
+
+Memory leaks can affect the performance, stability, and reliability of an application, especially in long-running programs.
+
+- Leaks gradually consume available memory, reducing the memory available to other processes.
+- Excessive memory usage can slow the application and degrade system performance.
+- Continued accumulation can cause allocation failures or out-of-memory errors and crashes.
+- Long-running applications such as servers may become unstable or unresponsive.
