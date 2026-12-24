@@ -1,48 +1,17 @@
-# _Generic Keyword in C
+# _Generic in C
 
-The `_Generic` selection in C chooses an expression based on the type of a controlling expression. Introduced in C11, it can be combined with macros to select type-specific operations.
-
-```c
-#include <stdio.h>
-
-int main(void) {
-    printf("%d\n", _Generic(1.0L, float: 1, double: 2,
-                            long double: 3, default: 0));
-    printf("%d\n", _Generic(1L, float: 1, double: 2,
-                            long double: 3, default: 0));
-    printf("%d\n", _Generic(1.0L, float: 1, double: 2,
-                            long double: 3));
-    return 0;
-}
-```
-
-**Output**
-
-```text
-3
-0
-3
-```
-
-## Syntax
+C11's `_Generic` selects an expression by the controlling expression's type.
 
 ```c
 _Generic(expression,
-    type_1: expression_1,
-    type_2: expression_2,
-    default: default_expression
-)
+    int: int_expression,
+    double: double_expression,
+    default: fallback_expression)
 ```
 
-- `expression` is the controlling expression whose type determines the selection.
-- Each type association specifies a type and a corresponding expression.
-- The optional `default` association is selected if no type matches.
+The controlling expression is not evaluated. Only the selected expression is evaluated. `default` is optional if a matching type is guaranteed.
 
-The controlling expression is not evaluated. Only the selected expression is evaluated when the generic selection is evaluated.
-
-## _Generic in Macros
-
-A macro can use `_Generic` to select an expression according to an argument's type.
+## Type selection in macros
 
 ```c
 #include <stdio.h>
@@ -61,24 +30,6 @@ int main(void) {
 }
 ```
 
-**Output**
+Output `String`, `Integer`, `Others` on separate lines. Select a function designator instead of a string to dispatch to typed functions.
 
-```text
-String
-Integer
-Others
-```
-
-This technique can imitate some aspects of function overloading by choosing different expressions or functions at compile time.
-
-## Advantages
-
-- Provides compile-time type selection.
-- Supports reusable macros that select type-specific operations.
-- Can improve type safety when used with appropriately typed functions.
-
-## Disadvantages
-
-- Complex selections and macros can be difficult to read.
-- Compiler diagnostics may be difficult to interpret in nested macros.
-- Expanded code can be harder to inspect and maintain.
+Each association must have a distinct compatible type. Keep selections simple for readable diagnostics and maintenance.
