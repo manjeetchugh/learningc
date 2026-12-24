@@ -115,7 +115,6 @@ Follow the steps in order, from basics to advanced. Each page links to the previ
 
 </details>
 
-
 ## 🛠️ Requirements
 
 - A C compiler, such as [GCC](https://gcc.gnu.org/) or [Turbo C++](https://developerinsider.co/download-turbo-c-for-windows-7-8-8-1-and-windows-10-32-64-bit-full-screen/)
@@ -193,9 +192,6 @@ Here we call the math.h library because we needed the sqrt() function</p>
 
 ### Main
 
-
-
-
 <table width="100%">
   <tr>
     <td valign="top" width="60%" rowspan="2" style="padding-right: 20px;">
@@ -241,4 +237,3 @@ Happy Coding! 🍻
   width="70%"
   alt="Footer"
   src="https://github.com/user-attachments/assets/00ef04cb-3e5c-4b6d-be10-ca6885d60f9c"/>
-
