@@ -18,7 +18,6 @@
 ---
 <img width="862" height="585" alt="image" src="https://github.com/user-attachments/assets/6f0fcd0c-6c3f-4be5-9fbc-1271f0bfc397" />
 
-
 ## 1. if Statement
 
 Executes a block only when a condition is true.
